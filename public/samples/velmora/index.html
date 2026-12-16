@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velmora Motors — Private car viewings</title>
+<link rel="preload" href="bebas.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#111110">
+<meta name="description" content="Compare luxury and performance cars at Velmora Motors and prepare a private viewing request.">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="../scroll-reveal.css">
+<script defer src="../scroll-reveal.js" data-site="velmora"></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<main>
+<section class="hero" id="top">
+<header><div class="wrap bar">
+<a class="logo" href="#top" aria-label="Velmora Motors home">
+<svg width="44" height="32" viewBox="0 0 52 32" fill="currentColor" aria-hidden="true"><path d="M0 2h10l16 23L42 2h10L26 32zM15 2h7l4 9 4-9h7L26 19z"/></svg>
+Velmora</a>
+<button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span></button>
+<nav id="navigation" aria-label="Main"><a href="#collection">Collection</a><a href="#about">Services</a><a href="#spotlight">Spotlight</a><a href="#faq">FAQ</a></nav>
+<a class="cta outline" href="#visit">Private viewing <span aria-hidden="true">↗</span></a>
+</div></header>
+<div class="scene">
+<picture class="cover">
+<source media="(max-aspect-ratio: 11/10)" srcset="coupe-portrait.webp">
+<img src="coupe.webp" alt="Copper Porsche 911 in the late afternoon light" fetchpriority="high">
+</picture>
+<div class="intro wrap">
+<h1><span><b>Exceptional cars.</b></span> <span><b>Unforgettable drives.</b></span></h1>
+<p>Compare luxury and performance cars, then choose one for a private viewing.</p>
+<a class="cta" href="#collection">Explore collection <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+</div>
+<div class="caption wrap"><a href="#collection" id="featured">Porsche 911 Carrera <span aria-hidden="true">↗</span></a></div>
+</div>
+</section>
+<section id="collection" class="wrap block">
+<h2>The collection</h2>
+<div class="filters" role="group" aria-label="Browse by category">
+<button aria-pressed="true">All cars</button><button>Performance</button><button>Luxury</button><button>SUVs</button><button>Electric</button>
+</div>
+<div class="showroom">
+<div id="cars" role="group" aria-label="Choose a vehicle"></div>
+<select id="model-picker" aria-label="Choose a vehicle"></select>
+<article id="selected" aria-live="polite"></article>
+</div>
+<p class="note">Sample inventory. All prices are in US dollars.</p>
+</section>
+<section id="about" class="block light"><div class="wrap">
+<h2>Our services</h2>
+<div class="columns">
+<article><h3>Vehicle inspection</h3><p>Review the service history, tyre condition and inspection notes before you decide.</p></article>
+<article><h3>Personal sourcing</h3><p>Tell us which model, colour and trim you want. We’ll narrow the search to cars that fit your budget.</p></article>
+<article><h3>Ownership support</h3><p>Plan your next service and keep track of the paperwork you’ll need after handover.</p></article>
+</div>
+</div></section>
+<section class="spot" id="spotlight">
+<img loading="lazy" src="detail.webp" alt="Close-up of the Huracán’s angular headlights and bonnet">
+<div class="wrap"><small>In the spotlight</small><h2>Lamborghini<br>Huracán</h2>
+<p>A low roofline, a naturally aspirated V10 and a cockpit built around the driver.</p>
+<a class="cta" href="#visit" data-car="Lamborghini Huracán">View the Huracán</a></div>
+</section>
+<section id="faq" class="block wrap split">
+<h2>Before your visit</h2>
+<div>
+<details><summary>How do I compare cars?</summary><p>Choose a category in the collection, then select a model to see its photo, specifications and asking price.</p></details>
+<details><summary>What should I ask about at a viewing?</summary><p>Ask to see the inspection report and service records. Check when the tyres and brakes were last replaced and which keys and documents come with the car.</p></details>
+<details><summary>Does saving a request reserve a car?</summary><p>No. You’ll download a file with your preferred vehicle and date. This demo doesn’t send a request or reserve a time.</p></details>
+</div></section>
+<section id="visit" class="block wrap split">
+<div><h2>Private viewing</h2>
+<p>Choose a car and a date to download your viewing request.</p>
+<p class="note">This demo saves a file on your device. No appointment is booked.</p></div>
+<form>
+<label>Vehicle<select name="car"></select></label>
+<label>Preferred date<input name="date" type="date" required></label>
+<label>Your name<input name="visitor" required autocomplete="name" maxlength="70" pattern=".*\S.*"></label>
+<button class="cta">Save viewing request <span>↓</span></button>
+<output role="status"></output>
+</form>
+</section>
+</main>
+<footer class="wrap"><a class="logo" href="#top">Velmora</a><span>Veyrden Court · Private showroom</span><a href="#top">Back to top ↑</a></footer>
+</body></html>

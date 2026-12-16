@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Halfpast | Strength and fitness gym, open from 5:30 am</title>
+  <meta name="description" content="A strength and fitness gym with coached one-hour sessions from 5:30 am. Your first visit is free. A fictional portfolio concept.">
+  <meta name="theme-color" content="#1b211e">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="sofia-condensed.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="halfpast.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="halfpast.js"></script>
+  <script defer src="../scroll-reveal.js" data-site="halfpast"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <picture>
+      <source media="(max-width: 700px)" srcset="photos/hero-tall-900.webp">
+      <img src="photos/hero-2000.webp" srcset="photos/hero-1200.webp 1200w, photos/hero-2000.webp 2000w" sizes="100vw" width="2000" height="1250" alt="A woman on a rowing machine beside tall windows before sunrise" fetchpriority="high">
+    </picture>
+    <div class="wrap top">
+      <span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#f6f6f2" stroke-width="3"/><path d="M16 7a9 9 0 0 1 0 18z" fill="#b7c4b1"/></svg>Halfpast</span>
+      <nav aria-label="Sections">
+        <a href="#training">Training</a>
+        <a href="#plan">Plan your week</a>
+        <a href="#prices">Prices</a>
+      </nav>
+      <a class="btn" href="#visit">Book a free visit</a>
+    </div>
+    <div class="wrap hero-copy">
+      <h1>Your workout, done by <em>seven.</em></h1>
+      <p class="text">A strength and fitness gym with coached one-hour sessions from 5:30 am. Your first visit is free.</p>
+      <div class="hero-end">
+        <a class="btn" href="#visit">Book a free visit</a>
+        <span id="next-session">First session: 5:30 am</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="mist" aria-label="Key facts">
+      <dl class="wrap facts">
+        <div><dt>First session, Monday to Saturday</dt><dd class="num">5:30 am</dd></div>
+        <div><dt>Start to finish, warm-up included</dt><dd class="num">60 min</dd></div>
+        <div><dt>People in a session, at most</dt><dd class="num">12</dd></div>
+        <div><dt>To join, and you can leave any month</dt><dd class="num">$0</dd></div>
+      </dl>
+    </section>
+
+    <section class="band">
+      <div class="wrap why">
+        <img src="photos/bench-1200.webp" srcset="photos/bench-640.webp 640w, photos/bench-1200.webp 1200w" sizes="(min-width: 960px) 56vw, 92vw" width="1200" height="960" loading="lazy" alt="A man sitting on a locker room bench before training">
+        <div class="why-copy">
+          <h2>The hard part is finding the hour.</h2>
+          <p class="text">Meetings run over. Dinner needs cooking. By eight in the evening, the gym is the easiest thing to drop.</p>
+          <p class="text">So we start before the day does. Come at 5:30, train for an hour, shower, and be out of the door by seven.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark" id="training">
+      <div class="wrap">
+        <div class="train-head">
+          <h2>Three sessions cover the whole body.</h2>
+          <p class="text">A coach runs every one. You follow the plan on the board and work at the level that suits you.</p>
+        </div>
+        <ul class="train">
+          <li>
+            <figure><img src="photos/strength-800.webp" srcset="photos/strength-440.webp 440w, photos/strength-800.webp 800w" sizes="(min-width: 620px) 31vw, 92vw" width="800" height="1067" loading="lazy" alt="A rack of dumbbells against a brick wall"></figure>
+            <h3>Strength</h3>
+            <p>Squat, press, hinge and pull. You add a little weight each week and write it down.</p>
+          </li>
+          <li>
+            <figure><img src="photos/engine-800.webp" srcset="photos/engine-440.webp 440w, photos/engine-800.webp 800w" sizes="(min-width: 620px) 31vw, 92vw" width="800" height="1067" loading="lazy" alt="A woman swinging red battle ropes"></figure>
+            <h3>Engine</h3>
+            <p>Ropes, bikes and rowers in short rounds, so the stairs stop leaving you out of breath.</p>
+          </li>
+          <li>
+            <figure><img src="photos/reset-800.webp" srcset="photos/reset-440.webp 440w, photos/reset-800.webp 800w" sizes="(min-width: 620px) 31vw, 92vw" width="800" height="1067" loading="lazy" alt="A man stretching his arm across his chest"></figure>
+            <h3>Reset</h3>
+            <p>Slow, loaded stretching for hips, back and shoulders that sit at a desk all day.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>Every minute has a job.</h2>
+        <ol class="hour">
+          <li><span class="num">10 min</span><strong>Warm up</strong><span>Row, then loosen up</span></li>
+          <li><span class="num">25 min</span><strong>Main work</strong><span>One big lift, coached set by set, with time to rest between them</span></li>
+          <li><span class="num">15 min</span><strong>Hard rounds</strong><span>Ropes, bikes or sleds at your own pace</span></li>
+          <li><span class="num">10 min</span><strong>Cool down</strong><span>Stretch and log it</span></li>
+        </ol>
+        <p class="text hour-end">This is a Strength session. Start at 5:30 and the hard part is over by 6:20.</p>
+      </div>
+    </section>
+
+    <section class="band plan" id="plan">
+      <div class="wrap">
+        <h2>Plan your week in three taps.</h2>
+        <div class="plan-grid">
+          <form class="asks" id="planner">
+            <fieldset>
+              <legend>What do you want most?</legend>
+              <div class="picks">
+                <label class="pick"><input type="radio" name="goal" value="strong" checked>Get stronger</label>
+                <label class="pick"><input type="radio" name="goal" value="fit">Get fitter</label>
+                <label class="pick"><input type="radio" name="goal" value="loose">Move better</label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>How many days a week?</legend>
+              <div class="picks">
+                <label class="pick"><input type="radio" name="days" value="2">2</label>
+                <label class="pick"><input type="radio" name="days" value="3" checked>3</label>
+                <label class="pick"><input type="radio" name="days" value="4">4</label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Which start time?</legend>
+              <div class="picks">
+                <label class="pick"><input type="radio" name="time" value="0" checked>5:30 am</label>
+                <label class="pick"><input type="radio" name="time" value="1">6:30 am</label>
+                <label class="pick"><input type="radio" name="time" value="2">12:30 pm</label>
+                <label class="pick"><input type="radio" name="time" value="3">5:30 pm</label>
+                <label class="pick"><input type="radio" name="time" value="4">6:30 pm</label>
+              </div>
+            </fieldset>
+          </form>
+          <div class="result">
+            <ul class="days" id="days" aria-label="Your week"></ul>
+            <p class="text" id="sum" aria-live="polite"></p>
+            <a class="btn" id="use-week" href="#visit">Book a free visit with this plan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="floor">
+      <img src="photos/floor-2000.webp" srcset="photos/floor-1000.webp 1000w, photos/floor-2000.webp 2000w" sizes="100vw" width="2000" height="1334" loading="lazy" alt="A row of air bikes on the gym floor">
+      <div class="wrap">
+        <h2>Twelve people. Kit for all of them.</h2>
+        <ul>
+          <li><strong>No waiting for a rack</strong>Sessions stop at twelve, so your bar stays yours.</li>
+          <li><strong>Bikes, rowers and ropes</strong>Set out before you arrive, ready for the hard rounds.</li>
+          <li><strong>Showers and lockers</strong>Go straight to work from here. Towels are included.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" id="prices">
+      <div class="wrap">
+        <h2>Pay monthly. Leave any month.</h2>
+        <ul class="prices">
+          <li><h3>Eight sessions a month</h3><p>Two a week, at any start time.</p><span class="num">$72</span></li>
+          <li><h3>Unlimited</h3><p>Every session, Monday to Saturday. Worth it from three days a week.</p><span class="num">$104</span></li>
+          <li><h3>Day pass</h3><p>One coached session, with no membership.</p><span class="num">$14</span></li>
+        </ul>
+        <p class="text prices-end">Your first visit costs nothing, and we don’t ask for a card.</p>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="wrap">
+        <h2>Before you set the alarm</h2>
+        <div class="asked">
+          <div><h3>I’ve never lifted. Is that a problem?</h3><p>No. Your coach teaches each lift with an empty bar first. You add weight when it feels steady.</p></div>
+          <div><h3>What if I oversleep?</h3><p>Move to a later session that day, up to 30 minutes before it starts. It still counts as one.</p></div>
+          <div><h3>What should I bring?</h3><p>Gym shoes, a water bottle and clothes for after. We supply towels, and lockers don’t need a padlock.</p></div>
+          <div><h3>What happens on a free visit?</h3><p>You join a normal session with a coach beside you. Afterwards you get a plan to keep, whether or not you join.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit dark" id="visit">
+      <img src="photos/visit-1100.webp" srcset="photos/visit-620.webp 620w, photos/visit-1100.webp 1100w" sizes="(min-width: 960px) 50vw, 100vw" width="1100" height="1158" loading="lazy" alt="A woman pulling the handle of a rowing machine">
+      <div class="visit-copy">
+        <h2>Try one session free.</h2>
+        <form class="form" id="visit-form" novalidate>
+          <p class="week-note" id="week-note" hidden></p>
+          <div class="pair">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required maxlength="80" data-missing="Enter your name so your coach can greet you." aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="120" data-missing="Enter your email so we can confirm the visit." aria-describedby="email-err"><p class="err" id="email-err"></p></div>
+            <div class="field"><label for="day">Day</label><select id="day" name="day"></select></div>
+            <div class="field"><label for="time">Start time</label><select id="time" name="time"></select></div>
+          </div>
+          <button class="btn" type="submit">Book my free visit</button>
+          <p>No card needed. This is a concept site, so nothing you type is sent.</p>
+        </form>
+        <div class="done" id="done" tabindex="-1" hidden>
+          <h3 id="done-title"></h3>
+          <p class="text"><strong id="done-when"></strong><br>Arrive ten minutes early in your gym clothes. Your coach will meet you at the door.</p>
+          <p>This is a concept site, so no email has been sent.</p>
+          <button class="link" type="button" id="change">Change the day or time</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Halfpast is a fictional gym made for a design portfolio. The prices, times and sessions are part of the concept. Photos: Tima Miroshnichenko on Pexels.</p>
+    </div>
+  </footer>
+</body>
+</html>
