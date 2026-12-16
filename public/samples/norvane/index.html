@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Norvane | Clear aligners, planned from a free scan</title>
+  <meta name="description" content="Straighten your teeth with clear aligners you take out to eat. Book a free scan and see a preview before you pay.">
+  <meta name="theme-color" content="#d3dde7">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="../rigvanta/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="norvane"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="mark.svg" width="30" height="30" alt="">Norvane</a>
+    <nav aria-label="On this page"><a href="#progress">Progress</a><a href="#prices">Prices</a><a href="#day">Daily wear</a><a href="#questions">Questions</a></nav>
+    <a class="button small" href="#book">Book a scan</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap stage">
+      <h1 id="title">Straight teeth, <strong>without the brackets.</strong></h1>
+      <div class="offer">
+        <p>Clear aligners made from a scan of your mouth. Take them out to eat, and see a preview of the result before you pay.</p>
+        <a class="button" href="#book">Book a free scan</a>
+      </div>
+      <div class="mouth">
+        <img src="model.webp" width="1400" height="943" fetchpriority="high" alt="Model of a straight row of teeth with a clear aligner lifted above it">
+        <img class="tray" src="aligner.webp" width="1400" height="943" fetchpriority="high" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="progress" aria-labelledby="progress-title">
+    <div class="wrap progress">
+      <div class="progress-copy">
+        <h2 id="progress-title">Drag through <strong>six months</strong></h2>
+        <p>Each aligner moves your teeth a fraction of a millimeter. You wear it for a week, then change to the next.</p>
+        <div class="slider">
+          <label for="month">Example plan for crowded front teeth</label>
+          <input id="month" type="range" min="0" max="6" value="0" step="1">
+          <div class="ticks" aria-hidden="true"><span>Start</span><span>Month 6</span></div>
+          <p class="now"><b id="month-name">Start</b><span id="month-text">Front teeth overlap and two have turned.</span></p>
+        </div>
+      </div>
+      <div class="frames" role="img" aria-label="Model of crowded teeth that straighten as the slider moves">
+        <img class="on" loading="lazy" src="month-0.webp" width="1197" height="732" alt="">
+        <img loading="lazy" src="month-1.webp" width="1197" height="732" alt="">
+        <img loading="lazy" src="month-2.webp" width="1197" height="732" alt="">
+        <img loading="lazy" src="month-3.webp" width="1197" height="732" alt="">
+        <img loading="lazy" src="month-4.webp" width="1197" height="732" alt="">
+        <img loading="lazy" src="month-5.webp" width="1197" height="732" alt="">
+        <img loading="lazy" src="month-6.webp" width="1197" height="732" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="white" id="prices" aria-labelledby="prices-title">
+    <form class="wrap section" id="plan">
+      <h2 id="prices-title">Which one looks <strong>like yours?</strong></h2>
+      <fieldset class="starts">
+        <legend class="sr">Choose the closest match</legend>
+        <label class="start"><input type="radio" name="start" value="two"><span class="pic"><img loading="lazy" src="start-two.webp" width="800" height="489" alt=""></span><span class="start-name">A crooked tooth or two</span><span class="start-price">$1,900</span><span class="start-what">About 3 months. Best when the rest of your bite already fits.</span></label>
+        <label class="start"><input type="radio" name="start" value="gaps"><span class="pic"><img loading="lazy" src="start-gaps.webp" width="800" height="489" alt=""></span><span class="start-name">Gaps</span><span class="start-price">$2,700</span><span class="start-what">4 to 6 months. The front teeth move together to close the spaces.</span></label>
+        <label class="start"><input type="radio" name="start" value="crowded" checked><span class="pic"><img loading="lazy" src="start-crowded.webp" width="800" height="489" alt=""></span><span class="start-name">Crowding</span><span class="start-price">$3,900</span><span class="start-what">6 to 9 months. We make room first, then turn each tooth into line.</span></label>
+      </fieldset>
+      <div class="sum">
+        <fieldset class="extras">
+          <legend>Every plan includes your aligners, check-ins and first retainer. Add extras:</legend>
+          <label><input type="checkbox" name="extra" value="whitening">Whitening kit <span>$180</span></label>
+          <label><input type="checkbox" name="extra" value="spare">Spare retainer <span>$120</span></label>
+          <label><input type="checkbox" name="extra" value="wire">Fixed retainer wire <span>$150</span></label>
+        </fieldset>
+        <div class="total">
+          <p role="status"><span id="total-label">Crowding</span><b id="total">$3,900</b></p>
+          <a class="button" href="#book" id="use-plan">Book a scan for this plan</a>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <section class="ice" id="day" aria-labelledby="day-title">
+    <div class="wrap section">
+      <h2 id="day-title">In for 22 hours. <strong>Out for meals.</strong></h2>
+      <div class="clock" role="img" aria-label="A day from midnight to midnight. The aligner is out for half an hour at breakfast, half an hour at lunch and an hour at dinner.">
+        <div class="meals"><span style="left:30.2%">Breakfast</span><span style="left:51%">Lunch</span><span style="left:79.2%">Dinner</span></div>
+        <div class="hours"><i style="flex:7"></i><i class="out" style="flex:.5"></i><i style="flex:4.5"></i><i class="out" style="flex:.5"></i><i style="flex:6"></i><i class="out" style="flex:1"></i><i style="flex:4.5"></i></div>
+        <div class="ends"><span>Midnight</span><span>Midnight</span></div>
+      </div>
+      <div class="split">
+        <p><b>22</b><span>hours in, including while you sleep. Skipping days slows the plan down.</span></p>
+        <p><b>2</b><span>hours out, for meals, coffee and brushing. Plain water is fine with them in.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="room" aria-labelledby="room-title">
+    <img loading="lazy" src="room.webp" srcset="room-small.webp 960w, room.webp 1920w" sizes="100vw" width="1920" height="1461" alt="Bright treatment room with a dental chair beside tall windows">
+    <div class="wrap">
+      <h2 id="room-title">Short visits. <strong>The rest happens at home.</strong></h2>
+      <ol>
+        <li><h3>Scan</h3><p>30 minutes with a small camera. You see the preview and the price.</p></li>
+        <li><h3>Fitting</h3><p>Three weeks later we check the first aligner and hand you the next few.</p></li>
+        <li><h3>Check-ins</h3><p>Every eight weeks, for about 15 minutes, to see that teeth are on track.</p></li>
+        <li><h3>Retainer</h3><p>On the last visit we fit the retainer that holds everything in place.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="white" id="questions" aria-labelledby="questions-title">
+    <div class="wrap section asks">
+      <div>
+        <h2 id="questions-title">What people ask <strong>at the scan</strong></h2>
+        <img loading="lazy" src="hands.webp" srcset="hands-small.webp 600w, hands.webp 1200w" sizes="(max-width:900px) 92vw, 38vw" width="1200" height="900" alt="Gloved hand setting out tools on a dental tray">
+      </div>
+      <div class="answers">
+        <details name="ask" open><summary>Do aligners hurt?</summary><p>Expect pressure or a dull ache for a day or two each time you change to a new one. It usually fades by the third day.</p></details>
+        <details name="ask"><summary>Will people notice them?</summary><p>They are clear and sit close to your teeth, so most people won’t from a normal distance. Some plans need small tooth-colored bumps that help the aligner grip.</p></details>
+        <details name="ask"><summary>Will they work for me?</summary><p>They suit most crowding and gaps. A large bite problem may need braces or surgery. If so, we tell you at the free scan.</p></details>
+        <details name="ask"><summary>What if I lose one?</summary><p>Put the previous aligner back in and call us. We will tell you whether to move on to the next one or wait for a replacement.</p></details>
+        <details name="ask"><summary>Will my teeth move back?</summary><p>They can, at any age. Wear your retainer every night after treatment to keep them where they are.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="book" aria-labelledby="book-title">
+    <div class="wrap section book">
+      <div class="book-copy">
+        <h2 id="book-title">See your preview <strong>for free</strong></h2>
+        <p>The scan takes 30 minutes. You leave with a preview, a plan length and one price. There is nothing to pay on the day.</p>
+        <p id="plan-note" class="plan-note" hidden></p>
+      </div>
+      <form id="booking" novalidate>
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required maxlength="80" data-missing="Enter your name so we know who to expect." aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+        <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="24" data-missing="Enter a phone number so we can confirm the time." data-wrong="Check the number. It needs at least 7 digits." aria-describedby="phone-err"><p class="err" id="phone-err"></p></div>
+        <div class="field"><label for="visit-day">Day</label><select id="visit-day" name="day"></select></div>
+        <div class="field"><label for="time">Time</label><select id="time" name="time"><option>9:00 am</option><option>11:30 am</option><option>2:00 pm</option><option>5:30 pm</option></select></div>
+        <button class="button" type="submit">Book my free scan</button>
+        <p class="fine">This is a concept site, so nothing you type is sent.</p>
+      </form>
+      <div class="done" id="done" tabindex="-1" hidden>
+        <h3 id="done-title"></h3>
+        <p><strong id="done-when"></strong></p>
+        <p>Brush before you come, and allow 30 minutes. We will show you the preview on screen.</p>
+        <p class="fine">This is a concept site, so no booking has been sent.</p>
+        <button class="text-button" type="button" id="change">Change the day or time</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top"><img src="mark.svg" width="30" height="30" alt="">Norvane</a>
+    <ul><li><a href="#progress">Progress</a></li><li><a href="#prices">Prices</a></li><li><a href="#day">Daily wear</a></li><li><a href="#questions">Questions</a></li></ul>
+  </div>
+  <div class="wrap small-print">
+    <p>Norvane is a fictional clinic made for a design portfolio. Prices and times are part of the concept, and nothing here is medical advice.</p>
+    <p>Photos: <a href="https://commons.wikimedia.org/wiki/File:Interieur,_overzicht_van_een_behandelkamer_van_de_tandartsenpraktijk_-_Dwingeloo_-_20534053_-_RCE.jpg">Paul van Galen</a> and <a href="https://commons.wikimedia.org/wiki/File:Preparing_Dental_Tools_for_Patient_Treatment.jpg">Jameswasswa</a> on Wikimedia Commons, cropped and toned, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC&nbsp;BY-SA&nbsp;4.0</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
