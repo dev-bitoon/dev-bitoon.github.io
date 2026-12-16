@@ -36,13 +36,16 @@ export function useFunnelModal() {
   useEffect(() => {
     if (!funnel) return
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') close()
+      if (e.key !== 'Escape') return
+      // Capture phase, so the gallery dialog underneath never sees this press.
+      e.stopPropagation()
+      close()
     }
-    document.addEventListener('keydown', onKey)
+    document.addEventListener('keydown', onKey, true)
     document.body.style.overflow = 'hidden'
     requestAnimationFrame(() => closeRef.current?.focus())
     return () => {
-      document.removeEventListener('keydown', onKey)
+      document.removeEventListener('keydown', onKey, true)
       // Always clear to default - never restore a possibly stale 'hidden'.
       document.body.style.overflow = ''
     }
@@ -69,7 +72,7 @@ export function useFunnelModal() {
             </div>
             <div className="funnels__modal-url" aria-hidden="true">
               <span className="funnels__modal-url-scheme">yoursite.com</span>
-              <span className="funnels__modal-url-path">{fullSrc(funnel)}</span>
+              <span className="funnels__modal-url-path">/sample/{funnel.file.split('/')[0].replace('.html', '')}</span>
             </div>
             <div className="funnels__modal-actions">
               <button
@@ -87,7 +90,7 @@ export function useFunnelModal() {
             className="funnels__modal-iframe"
             src={fullSrc(funnel)}
             title={funnel.label}
-            sandbox="allow-same-origin allow-forms allow-scripts allow-popups"
+            sandbox="allow-same-origin allow-forms allow-scripts allow-popups allow-downloads"
           />
         </div>
       </div>,

@@ -4,8 +4,7 @@ import Flagship from '@/components/Flagship'
  * ShowcaseGrid - the /showcase view on one glass sheet.
  *
  * A page head with a badge card on the right, then the Flagship build: the
- * five-tab product mock, the copy, the CTA, and the testimonial marquee that
- * runs under it. Same head and glass as Projects and Services, so the shell
+ * five-tab product mock, copy and CTA. Same head and glass as Projects and Services, so the shell
  * reads as one system. Styles live in src/styles/showcase.css (.ktools).
  */
 export default function ShowcaseGrid() {
@@ -15,7 +14,7 @@ export default function ShowcaseGrid() {
         <div className="ktools__head-copy">
           <span className="pgrid__eyebrow">Showcase</span>
           <h1 className="pgrid__title" id="showcase-title">
-            Your flagship product, and the people using it.
+            Your flagship product.
           </h1>
           <p className="pgrid__lede">
             PLACEHOLDER - tell me what to put here: one line on what this product is and why a visitor should look at it.

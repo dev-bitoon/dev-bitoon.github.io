@@ -5,12 +5,11 @@ import { motionReduced } from '@/lib/a11y'
 
 /**
  * The phone navigation: a bottom tab bar with Contact as the raised action
- * in the middle. Five slots for seven routes - Showcase and Testimonials
- * are reached from Home's explore row and from the pages that cite them.
+ * in the middle. Showcase is reached from Home's explore row.
  *
  * One pill marks the current tab and travels to the next one, stretching
  * toward it and settling (Liquid Glass). It skips Contact - the raised button
- * is its own mark - and hides on the two routes that have no tab. The bar
+ * is its own mark - and hides on Showcase. The bar
  * slides away while the visitor reads down a page and returns the moment
  * they scroll back up.
  *

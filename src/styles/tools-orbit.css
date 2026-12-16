@@ -1,0 +1,71 @@
+.tools-orbit.bento__card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 6px;
+  --orbit-period: 36s;
+}
+.tools-orbit.bento__card .bento__label { padding: 0; }
+.tools-orbit .bento__title { text-wrap: balance; line-height: 1.25; }
+
+/* Scale the entire orbit against the shorter side of the available space. */
+.tools-orbit__stage {
+  container-type: size;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--navy) 6%, transparent), transparent);
+}
+.tools-orbit__hub, .tools-orbit__ring { grid-area: 1 / 1; aspect-ratio: 1; }
+.tools-orbit__hub {
+  display: grid;
+  place-items: center;
+  width: 24cqmin;
+  border-radius: 26%;
+  color: var(--paper);
+  background: var(--navy);
+  box-shadow: 0 0 0 4px var(--line), 0 5px 14px #071e4020;
+}
+.tools-orbit__ring {
+  position: relative;
+  width: 76cqmin;
+  list-style: none;
+  border-radius: 50%;
+  outline: 1px dashed color-mix(in srgb, var(--navy) 28%, transparent);
+  animation: tool-revolution var(--orbit-period) linear infinite;
+}
+.tools-orbit__position {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 19cqmin;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%) rotate(var(--angle)) translateX(38cqmin) rotate(calc(-1 * var(--angle)));
+}
+.tools-orbit__tile {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 26%;
+  background: #fff;
+  border: 1px solid #0b1e3f1c;
+  box-shadow: 0 3px 7px #06193615;
+  /* Cancel the ring rotation to keep every brand mark upright. */
+  animation: tool-revolution var(--orbit-period) linear infinite reverse;
+}
+.tools-orbit__tile img { width: 64%; height: 64%; object-fit: contain; }
+@keyframes tool-revolution { to { transform: rotate(1turn); } }
+@media (max-width: 1099px) {
+  .home > .tools-orbit {
+    margin-top: 10px;
+    width: min(100%, 300px);
+    height: 277px;
+    align-self: center;
+    scroll-margin-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tools-orbit__ring, .tools-orbit__tile { animation: none; }
+}

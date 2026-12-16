@@ -94,13 +94,35 @@
    and let the strip line up with the workflow window below it. */
 .home .tools-marquee { margin: 0; border-radius: 14px; border: 1px solid var(--line-strong); }
 /* Smaller on Home: the strip is a band under the head, not a section. */
-.home .tools-marquee__track { gap: 44px; padding: 14px 28px; }
+/* Each copy fills at least one viewport of the strip. Equal outer half-gaps
+   keep the midpoint aligned with the start of the second copy. */
+.home .tools-marquee__track {
+  min-width: var(--track-min, 200%);
+  justify-content: space-around;
+  gap: 44px;
+  padding: 14px 22px;
+}
 .home .tools-marquee__item { gap: 10px; padding-right: 44px; font-size: 13.5px; }
+/* With motion off, let visitors scroll through one complete set of tools. */
+.home .tools-marquee { overflow-x: var(--track-overflow, hidden); }
+.home .tools-marquee__item[data-copy] { display: var(--track-copy, inline-flex); }
+:root[data-a11y-motion='true'] .tools-marquee {
+  --track-min: 100%;
+  --track-overflow: auto;
+  --track-copy: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .home .tools-marquee {
+    --track-min: 100%;
+    --track-overflow: auto;
+    --track-copy: none;
+  }
+}
 .home .tools-marquee__item::after { height: 16px; }
 .home .tools-marquee__icon, .home .tools-marquee__img { width: 20px; height: 20px; }
 /* Phones: the 44px gaps left two logos on screen. Pack the strip. */
 @media (max-width: 640px) {
-  .home .tools-marquee__track { gap: 22px; padding: 10px 14px; }
+  .home .tools-marquee__track { gap: 22px; padding: 10px 11px; }
   .home .tools-marquee__item { gap: 8px; padding-right: 22px; font-size: 12px; }
   .home .tools-marquee__icon, .home .tools-marquee__img { width: 18px; height: 18px; }
   .home__glass { padding: 12px; border-radius: var(--radius-card); gap: 12px; }

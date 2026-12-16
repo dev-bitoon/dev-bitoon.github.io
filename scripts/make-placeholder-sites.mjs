@@ -83,7 +83,8 @@ const SITES = 6
 mkdirSync(join(root, 'funnels', 'thumbs'), { recursive: true })
 mkdirSync(join(root, 'samples', 'thumbs'), { recursive: true })
 
-for (let i = 1; i <= FUNNELS; i++) {
+// Funnels 01-03 were removed.
+for (let i = 4; i <= FUNNELS; i++) {
   const n = String(i).padStart(2, '0')
   const p = PALETTES[(i - 1) % PALETTES.length]
   const body = hero('Funnel', n, p, i % 2 ? form() : '') + cards()
@@ -95,4 +96,4 @@ for (let i = 1; i <= SITES; i++) {
   const body = hero('Website', n, p) + cards() + band()
   writeFileSync(join(root, 'samples', `placeholder-site-${n}.html`), page({ title: `Placeholder Website ${n}`, kind: 'Website', n, p, body }))
 }
-console.log(`wrote ${FUNNELS} funnels + ${SITES} websites`)
+console.log(`wrote ${FUNNELS - 3} funnels + ${SITES} websites`)

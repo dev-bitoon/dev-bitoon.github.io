@@ -674,55 +674,7 @@ type Feedback = {
 }
 
 /* Use real quotes only, kept verbatim, with the person's permission. */
-const FEEDBACKS: Feedback[] = [
-  {
-    name: 'Client Name',
-    date: 'Jan 5, 2026',
-    rating: 5,
-    context: 'PLACEHOLDER',
-    quote:
-      'PLACEHOLDER - tell me what to put here: a real quote from someone who used your product, word for word, two to four sentences on what it did for them.',
-  },
-  {
-    name: 'Client Name',
-    date: 'Jan 4, 2026',
-    rating: 5,
-    context: 'PLACEHOLDER',
-    quote:
-      'PLACEHOLDER - tell me what to put here: a real quote about a specific feature or result, with a number if they gave one.',
-  },
-  {
-    name: 'Client Name',
-    date: 'Jan 3, 2026',
-    rating: 5,
-    context: 'PLACEHOLDER',
-    quote:
-      'PLACEHOLDER - tell me what to put here: a short real quote, one sentence is fine.',
-  },
-  {
-    name: 'Client Name',
-    date: 'Jan 2, 2026',
-    rating: 5,
-    context: 'PLACEHOLDER',
-    quote:
-      'PLACEHOLDER - tell me what to put here: a real quote about working with you or the support you gave, not just the product.',
-  },
-  {
-    name: 'Client Name',
-    date: 'Jan 1, 2026',
-    rating: 4,
-    context: 'PLACEHOLDER',
-    quote: 'PLACEHOLDER - tell me what to put here: a one-line quote.',
-  },
-  {
-    name: 'Client Name',
-    date: 'Dec 31, 2025',
-    rating: 5,
-    context: 'PLACEHOLDER',
-    quote:
-      'PLACEHOLDER - tell me what to put here: a real quote from a community member or early user, two sentences.',
-  },
-]
+const FEEDBACKS: Feedback[] = []
 
 const AUTO_ADVANCE_MS = 6000
 
@@ -866,7 +818,7 @@ export default function Flagship({ eyebrow = '12 / Flagship build' }: FlagshipPr
         </div>
       </div>
 
-      <div className="flagship__feedback" aria-labelledby="flagship-feedback-heading">
+      {FEEDBACKS.length > 0 && <div className="flagship__feedback" aria-labelledby="flagship-feedback-heading">
         <header className="flagship__feedback-header">
           <span className="flagship__feedback-eyebrow">What people say about it</span>
           <h4 className="flagship__feedback-title" id="flagship-feedback-heading">
@@ -938,7 +890,7 @@ export default function Flagship({ eyebrow = '12 / Flagship build' }: FlagshipPr
             ))}
           </div>
         </div>
-      </div>
+      </div>}
     </aside>
   )
 }
