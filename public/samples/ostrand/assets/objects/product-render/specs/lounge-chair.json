@@ -1,0 +1,237 @@
+{
+ "id": "lounge-chair",
+ "name": "Rowe lounge chair",
+ "label": "A rounded lounge chair upholstered in oatmeal outdoor fabric, with a loose back cushion and thin bronze legs, turning slowly",
+ "units": "m",
+ "angle": -55,
+ "turn": {
+  "mode": "spin",
+  "speed": 18
+ },
+ "camera": {
+  "elev": 22
+ },
+ "materials": {
+  "fabric": {
+   "kind": "fabric",
+   "color": "#bfa98a",
+   "weave": 900
+  },
+  "leg": {
+   "kind": "paint",
+   "color": "#3a332c",
+   "finish": "satin"
+  }
+ },
+ "supports": [
+  "three-quarter",
+  "side",
+  "front"
+ ],
+ "make": {
+  "variants": [
+   "three-quarter",
+   "side",
+   "front"
+  ],
+  "grounds": [
+   "light"
+  ],
+  "px": 1100
+ },
+ "parts": [
+  {
+   "name": "shell",
+   "type": "arc",
+   "axis": "y",
+   "at": [
+    -0.02,
+    0.49,
+    0
+   ],
+   "R": 0.335,
+   "a0": 138,
+   "a1": 402,
+   "size": [
+    0.15,
+    0.34
+   ],
+   "mat": "fabric"
+  },
+  {
+   "name": "back rise",
+   "type": "arc",
+   "axis": "y",
+   "at": [
+    -0.02,
+    0.58,
+    0
+   ],
+   "R": 0.335,
+   "a0": 215,
+   "a1": 325,
+   "size": [
+    0.15,
+    0.3
+   ],
+   "mat": "fabric",
+   "blend": 0.09
+  },
+  {
+   "name": "base",
+   "type": "cylinder",
+   "at": [
+    -0.02,
+    0.33,
+    0
+   ],
+   "r": 0.33,
+   "h": 0.2,
+   "round": 0.07,
+   "mat": "fabric",
+   "blend": 0.05
+  },
+  {
+   "name": "arm end a",
+   "type": "ellipsoid",
+   "at": [
+    0.20415875313021756,
+    0.47,
+    -0.24895351653492706
+   ],
+   "size": [
+    0.15,
+    0.3,
+    0.15
+   ],
+   "mat": "fabric",
+   "blend": 0.04
+  },
+  {
+   "name": "arm end b",
+   "type": "ellipsoid",
+   "at": [
+    0.2041587531302176,
+    0.47,
+    0.248953516534927
+   ],
+   "size": [
+    0.15,
+    0.3,
+    0.15
+   ],
+   "mat": "fabric",
+   "blend": 0.04
+  },
+  {
+   "name": "seat cushion",
+   "type": "seat",
+   "style": "cushion",
+   "at": [
+    0.05,
+    0.46,
+    0
+   ],
+   "size": [
+    0.46,
+    0.1,
+    0.47
+   ],
+   "mat": "fabric",
+   "blend": 0.012
+  },
+  {
+   "name": "back pillow",
+   "type": "seat",
+   "style": "cushion",
+   "at": [
+    -0.16,
+    0.6,
+    0
+   ],
+   "size": [
+    0.3,
+    0.09,
+    0.32
+   ],
+   "rot": [
+    0,
+    0,
+    100
+   ],
+   "mat": "fabric"
+  },
+  {
+   "name": "leg 0",
+   "type": "tube",
+   "from": [
+    0.2,
+    0.24,
+    0.2
+   ],
+   "to": [
+    0.25,
+    0,
+    0.25
+   ],
+   "r": 0.012,
+   "r2": 0.008,
+   "cap": "round",
+   "mat": "leg"
+  },
+  {
+   "name": "leg 1",
+   "type": "tube",
+   "from": [
+    0.2,
+    0.24,
+    -0.2
+   ],
+   "to": [
+    0.25,
+    0,
+    -0.25
+   ],
+   "r": 0.012,
+   "r2": 0.008,
+   "cap": "round",
+   "mat": "leg"
+  },
+  {
+   "name": "leg 2",
+   "type": "tube",
+   "from": [
+    -0.2,
+    0.24,
+    0.2
+   ],
+   "to": [
+    -0.25,
+    0,
+    0.25
+   ],
+   "r": 0.012,
+   "r2": 0.008,
+   "cap": "round",
+   "mat": "leg"
+  },
+  {
+   "name": "leg 3",
+   "type": "tube",
+   "from": [
+    -0.2,
+    0.24,
+    -0.2
+   ],
+   "to": [
+    -0.25,
+    0,
+    -0.25
+   ],
+   "r": 0.012,
+   "r2": 0.008,
+   "cap": "round",
+   "mat": "leg"
+  }
+ ]
+}

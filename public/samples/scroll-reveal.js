@@ -8,6 +8,8 @@
     velmora: '.block h2, .filters, .showroom > *, #collection .note, .columns article, .spot .wrap, #faq details, #visit p, #visit form, footer',
     halfpast: '.band h2, .why > img, .why .text, .train-head .text, .train li, .hour li, .hour-end, .asks fieldset, .result, .floor h2, .floor li, .prices li, .prices-end, .asked > div, .visit > img, .visit-copy > h2, .visit-copy > form',
     tarnhald: '.making h2, .making .lede, .steps li, .stages-art, .heat h2, .heat-head p, .heat-art, .heats li, .shapes-head > *, .tile, .build h2, .preview-col, #order fieldset, .fields, .care h2, .care-list li, .care-art, .asked-head, .answers details',
+    aubrell: 'main section:not(.hero):not(.page-head):not(.detail-head):not(.gallery-wrap) h2, .cards > li, .includes > li, .show-head .tabs, .area-photo, .area-list > li, .stats > li, .tl-photo, .timeline > details, .faq-list > details, .faq-photo, .book-copy > p, .book-card, .book-photo, .close-copy > p, .close-copy > .button, .close-photo, .posts > li, .lead-post, .wide-photo img, .rules li, .office > *, .agents > li, .facts, .detail-copy > :not(.facts), .prose > *',
+    ostrand: 'main section:not(.hero):not(.page-head):not(.product) h2, .grid > li, .cat-list > li, .band-copy > p, .band-copy > a, .mat-cards > li, .facts > li, .wall > div, .statement-pic, .big-grey, .statement .button, .faq-list > details, .faq-side p, .close-copy > p, .close-copy > .button, .story-pic, .story-copy > p, .story-copy > a, .steps > li, .process-pic, .wide-photo img',
     heritage: 'main section:not(.hero) h2, main .grid > article, #festivals a.group, #towns-heading + ul, [aria-labelledby="about-heading"] h2 + *, footer .grid > *'
   }
   const selector = selectors[site]

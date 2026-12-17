@@ -88,6 +88,20 @@ export const featuredSites: Funnel[] = [
     desc: 'Pick a blade shape, steel and handle, see the knife and its price change, then request a drawing.',
     dir: 'samples',
   },
+  {
+    file: 'aubrell/index.html',
+    label: 'Aubrell — Real Estate',
+    tag: 'Website',
+    desc: 'A 20-page estate agency site: filter homes to buy or rent, browse each home\'s photos and book a viewing.',
+    dir: 'samples',
+  },
+  {
+    file: 'ostrand/index.html',
+    label: 'Ostrand — Outdoor Furniture Shop',
+    tag: 'Website',
+    desc: 'A 17-page furniture shop with a spinning 3D chair: filter 13 pieces, add them to a cart and try the demo checkout.',
+    dir: 'samples',
+  },
 ]
 
 export const websiteFunnel = [...featuredSites, ...['01', '02', '03', '04', '05', '06'].map(site)]

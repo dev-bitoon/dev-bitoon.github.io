@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Checkout | Ostrand</title>
+  <meta name="description" content="Check your order and delivery details. This is a demo shop: nothing is charged and nothing is sent.">
+  <meta name="theme-color" content="#ecebe7">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="intertight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="ostrand"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="26" height="26" alt="">Ostrand</a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html" aria-current=page>Shop</a><a href="about.html">About</a></nav>
+    <div class="bar-end">
+      <button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart">Cart <span class="cart-count" data-cart-count>0</span></button>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main"><a href="index.html">Home</a><a href="shop.html" aria-current=page>Shop</a><a href="about.html">About</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+  <section class="page-head slim" aria-labelledby="co-title">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="shop.html">Shop</a><span aria-hidden="true">/</span><span aria-current="page">Checkout</span></nav>
+      <h1 id="co-title">Checkout</h1>
+    </div>
+  </section>
+  <section class="section checkout" aria-label="Order">
+    <div class="wrap co-grid">
+      <form class="co-form" data-checkout novalidate>
+        <p class="demo-note">This is a demo shop. Nothing is charged and nothing is sent when you place the order.</p>
+        <fieldset>
+          <legend>Contact</legend>
+          <div class="field"><label for="co-email">Email</label><input id="co-email" name="email" type="email" autocomplete="email" required aria-describedby="co-email-err"><p class="err" id="co-email-err" hidden>Enter an email address, like name@example.com.</p></div>
+        </fieldset>
+        <fieldset>
+          <legend>Delivery address</legend>
+          <div class="field"><label for="co-name">Full name</label><input id="co-name" name="name" autocomplete="name" required aria-describedby="co-name-err"><p class="err" id="co-name-err" hidden>Enter the name for the delivery.</p></div>
+          <div class="field"><label for="co-street">Street and number</label><input id="co-street" name="street" autocomplete="address-line1" required aria-describedby="co-street-err"><p class="err" id="co-street-err" hidden>Enter the street and house number.</p></div>
+          <div class="two">
+            <div class="field"><label for="co-town">Town</label><input id="co-town" name="town" autocomplete="address-level2" required aria-describedby="co-town-err"><p class="err" id="co-town-err" hidden>Enter the town.</p></div>
+            <div class="field"><label for="co-post">Postcode</label><input id="co-post" name="postcode" autocomplete="postal-code" required aria-describedby="co-post-err"><p class="err" id="co-post-err" hidden>Enter the postcode.</p></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Delivery day</legend>
+          <label class="choice"><input type="radio" name="when" value="standard" checked><span><b>Within 10 working days</b><span>We call two days ahead to set a time.</span></span><span class="choice-price">Included</span></label>
+          <label class="choice"><input type="radio" name="when" value="named"><span><b>A day you choose</b><span>Pick the day on the phone call.</span></span><span class="choice-price">$40</span></label>
+        </fieldset>
+        <button class="button wide" type="submit">Place demo order</button>
+      </form>
+      <aside class="co-sum" aria-labelledby="sum-title">
+        <h2 id="sum-title">Your order</h2>
+        <ul class="cart-lines small" data-sum-lines></ul>
+        <p class="sum-empty" data-sum-empty hidden>Your cart is empty. <a href="shop.html">Shop all 13 pieces</a></p>
+        <dl class="sums"><div><dt>Subtotal</dt><dd data-sum-subtotal>$0</dd></div><div><dt>Delivery</dt><dd data-sum-delivery>Free</dd></div><div class="total"><dt>Total</dt><dd data-sum-total>$0</dd></div></dl>
+      </aside>
+      <div class="done" data-done tabindex="-1" hidden>
+        <h2>Demo order placed</h2>
+        <p class="done-text" data-done-text></p>
+        <a class="button" href="shop.html">Back to the shop</a>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog class="drawer" id="cart" aria-labelledby="cart-title">
+  <div class="drawer-head"><h2 id="cart-title">Your cart</h2><button class="drawer-close" type="button" data-close>Close</button></div>
+  <ul class="cart-lines" data-cart-lines></ul>
+  <div class="cart-empty" data-cart-empty><p>Nothing in your cart yet.</p><a class="button" href="shop.html">Shop all 13 pieces</a></div>
+  <div class="cart-foot" data-cart-foot>
+    <dl class="sums"><div><dt>Subtotal</dt><dd data-cart-subtotal>$0</dd></div><div><dt>Delivery</dt><dd data-cart-delivery>Free</dd></div></dl>
+    <p class="note" data-cart-note></p>
+    <a class="button wide" href="checkout.html">Go to checkout</a>
+  </div>
+</dialog>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="brand" href="index.html"><img src="mark-light.svg" width="26" height="26" alt="">Ostrand</a>
+      <p>Garden furniture in teak, steel and cane, made in one workshop and delivered in 10 working days.</p>
+    </div>
+    <div class="foot-cols">
+      <ul aria-label="Shop"><li><a href="shop.html?cat=lounge">Lounge chairs</a></li><li><a href="shop.html?cat=dining">Dining</a></li><li><a href="shop.html?cat=sofas">Sofas &amp; benches</a></li><li><a href="shop.html?cat=loungers">Loungers</a></li></ul>
+      <ul aria-label="Company"><li><a href="about.html">About the workshop</a></li><li><a href="about.html#delivery">Delivery and returns</a></li><li><a href="mailto:hello@ostrand.example">Email us</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap small-print">
+    <p>Ostrand is a fictional shop made for a design portfolio. Products, prices and policies are examples, and nothing can be ordered.</p>
+    <p>Photos: Unsplash contributors. The Rowe chair is a 3D model made for this concept.</p>
+  </div>
+</footer>
+</body>
+</html>

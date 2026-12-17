@@ -1,0 +1,88 @@
+{
+ "id": "lounge-chair",
+ "made": "2026-12-17T11:12:12.257Z",
+ "px": 1100,
+ "grounds": [
+  "light"
+ ],
+ "colors": [
+  "page"
+ ],
+ "variants": {
+  "three-quarter": {
+   "view": "three-quarter",
+   "scene": null,
+   "off": false,
+   "grounds": [
+    "light"
+   ],
+   "stills": {
+    "light": {
+     "page": {
+      "file": "stills/lounge-chair-three-quarter-page.webp",
+      "half": "stills/lounge-chair-three-quarter-page-half.webp",
+      "w": 1032,
+      "h": 1119
+     }
+    }
+   },
+   "box": [
+    0.0058,
+    0.0054,
+    0.9583,
+    0.9678
+   ],
+   "px": 1100
+  },
+  "side": {
+   "view": "side",
+   "scene": null,
+   "off": false,
+   "grounds": [
+    "light"
+   ],
+   "stills": {
+    "light": {
+     "page": {
+      "file": "stills/lounge-chair-side-page.webp",
+      "half": "stills/lounge-chair-side-page-half.webp",
+      "w": 1161,
+      "h": 1141
+     }
+    }
+   },
+   "box": [
+    0.0052,
+    0.0053,
+    0.9268,
+    0.9667
+   ],
+   "px": 1100
+  },
+  "front": {
+   "view": "front",
+   "scene": null,
+   "off": false,
+   "grounds": [
+    "light"
+   ],
+   "stills": {
+    "light": {
+     "page": {
+      "file": "stills/lounge-chair-front-page.webp",
+      "half": "stills/lounge-chair-front-page-half.webp",
+      "w": 1132,
+      "h": 1118
+     }
+    }
+   },
+   "box": [
+    0.0053,
+    0.0054,
+    0.985,
+    0.9696
+   ],
+   "px": 1100
+  }
+ }
+}

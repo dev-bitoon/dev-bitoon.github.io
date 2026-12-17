@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Homes to buy and rent | Aubrell</title>
+  <meta name="description" content="Six homes for sale and four to rent across five coastal districts, each walked by an Aubrell agent.">
+  <meta name="theme-color" content="#f5f4ef">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="aubrell"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Aubrell</a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="properties.html" aria-current=page>Properties</a><a href="about.html">About</a><a href="agents.html">Agents</a><a href="blog.html">Blog</a></nav>
+    <a class="button small" href="contact.html">Book a viewing</a>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main"><a href="index.html">Home</a><a href="properties.html" aria-current=page>Properties</a><a href="about.html">About</a><a href="agents.html">Agents</a><a href="blog.html">Blog</a><a class="button" href="contact.html">Book a viewing</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+
+  <section class="page-head" aria-labelledby="list-title">
+    <div class="wrap">
+      <p class="eyebrow">Buy and rent</p>
+      <h1 id="list-title">Ten homes, each one <em>walked by us first.</em></h1>
+      <p class="lede">Six for sale and four to rent across five districts. Every listing has a named agent who has been inside.</p>
+    </div>
+  </section>
+  <section class="listing section" aria-label="Homes">
+    <div class="wrap">
+      <form class="filters" id="filters" aria-label="Filter homes">
+        <fieldset class="seg"><legend class="sr">Show</legend>
+          <label><input type="radio" name="type" value="all" checked><span>All</span></label>
+          <label><input type="radio" name="type" value="buy"><span>Buy</span></label>
+          <label><input type="radio" name="type" value="rent"><span>Rent</span></label>
+        </fieldset>
+        <label class="pick"><span>District</span><select name="district"><option value="">Any district</option><option>Harbour Rise</option><option>Larch Hill</option><option>Millbrook</option><option>Old Quay</option><option>The Strand</option></select></label>
+        <label class="pick"><span>Bedrooms</span><select name="beds"><option value="0">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></label>
+        <p class="count" id="count" aria-live="polite">10 homes</p>
+      </form>
+      <ul class="cards" id="results"><li class="card" data-type="buy" data-district="Larch Hill" data-beds="4">
+        <a href="cliff-house.html">
+          <span class="frame"><img src="photos/cliff-sm.webp" srcset="photos/cliff-sm.webp 800w, photos/cliff.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="901" loading="lazy" alt="A white villa with a pool terrace and palm trees under a blue sky."><span class="tag">For sale</span></span>
+          <span class="card-head"><h3>Cliff House</h3><span class="price">$1,450,000</span></span>
+          <span class="meta">Larch Hill · 4 bed · 3 bath · 3,120 sq ft</span>
+        </a>
+      </li><li class="card" data-type="buy" data-district="Old Quay" data-beds="5">
+        <a href="courtyard-villa.html">
+          <span class="frame"><img src="photos/villa-sm.webp" srcset="photos/villa-sm.webp 800w, photos/villa.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="1071" loading="lazy" alt="A whitewashed villa with arched doors around a lit round pool at dusk."><span class="tag">For sale</span></span>
+          <span class="card-head"><h3>Courtyard Villa</h3><span class="price">$2,180,000</span></span>
+          <span class="meta">Old Quay · 5 bed · 4 bath · 4,300 sq ft</span>
+        </a>
+      </li><li class="card" data-type="buy" data-district="Millbrook" data-beds="4">
+        <a href="lamplight-house.html">
+          <span class="frame"><img src="photos/lamplight-sm.webp" srcset="photos/lamplight-sm.webp 800w, photos/lamplight.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="1067" loading="lazy" alt="A timber family house with warm lit windows at dusk."><span class="tag">For sale</span></span>
+          <span class="card-head"><h3>Lamplight House</h3><span class="price">$865,000</span></span>
+          <span class="meta">Millbrook · 4 bed · 3 bath · 2,650 sq ft</span>
+        </a>
+      </li><li class="card" data-type="buy" data-district="Millbrook" data-beds="3">
+        <a href="garden-bungalow.html">
+          <span class="frame"><img src="photos/bungalow-sm.webp" srcset="photos/bungalow-sm.webp 800w, photos/bungalow.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="1067" loading="lazy" alt="A modern single-storey house with a double garage and a paved driveway."><span class="tag">For sale</span></span>
+          <span class="card-head"><h3>Garden Bungalow</h3><span class="price">$540,000</span></span>
+          <span class="meta">Millbrook · 3 bed · 2 bath · 1,640 sq ft</span>
+        </a>
+      </li><li class="card" data-type="buy" data-district="The Strand" data-beds="3">
+        <a href="sea-cottage.html">
+          <span class="frame"><img src="photos/cottage-sm.webp" srcset="photos/cottage-sm.webp 800w, photos/cottage.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="1067" loading="lazy" alt="A small white cottage with a blue door and a tiled roof above a pebble cove."><span class="tag">For sale</span></span>
+          <span class="card-head"><h3>Sea Cottage</h3><span class="price">$720,000</span></span>
+          <span class="meta">The Strand · 3 bed · 2 bath · 1,480 sq ft</span>
+        </a>
+      </li><li class="card" data-type="buy" data-district="Larch Hill" data-beds="2">
+        <a href="lake-cabin.html">
+          <span class="frame"><img src="photos/cabin-sm.webp" srcset="photos/cabin-sm.webp 800w, photos/cabin.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="1067" loading="lazy" alt="Red timber boathouses reflected in a calm lake."><span class="tag">For sale</span></span>
+          <span class="card-head"><h3>Lake Cabin</h3><span class="price">$395,000</span></span>
+          <span class="meta">Larch Hill · 2 bed · 1 bath · 920 sq ft</span>
+        </a>
+      </li><li class="card" data-type="rent" data-district="Harbour Rise" data-beds="3">
+        <a href="roofline-house.html">
+          <span class="frame"><img src="photos/roofline-sm.webp" srcset="photos/roofline-sm.webp 800w, photos/roofline.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="1260" loading="lazy" alt="A white modern house with a pergola roof and lit rooms."><span class="tag">To rent</span></span>
+          <span class="card-head"><h3>Roofline House</h3><span class="price">$5,400 a month</span></span>
+          <span class="meta">Harbour Rise · 3 bed · 2 bath · 2,100 sq ft</span>
+        </a>
+      </li><li class="card" data-type="rent" data-district="Harbour Rise" data-beds="1">
+        <a href="studio-791.html">
+          <span class="frame"><img src="photos/studio-sm.webp" srcset="photos/studio-sm.webp 800w, photos/studio.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="1067" loading="lazy" alt="A modern black and white apartment building against the sky."><span class="tag">To rent</span></span>
+          <span class="card-head"><h3>Studio 791</h3><span class="price">$2,150 a month</span></span>
+          <span class="meta">Harbour Rise · 1 bed · 1 bath · 640 sq ft</span>
+        </a>
+      </li><li class="card" data-type="rent" data-district="Old Quay" data-beds="2">
+        <a href="balcony-flat.html">
+          <span class="frame"><img src="photos/balcony-sm.webp" srcset="photos/balcony-sm.webp 800w, photos/balcony.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="1067" loading="lazy" alt="White apartment buildings reflected in the still water of the quay."><span class="tag">To rent</span></span>
+          <span class="card-head"><h3>Balcony Flat</h3><span class="price">$2,900 a month</span></span>
+          <span class="meta">Old Quay · 2 bed · 1 bath · 980 sq ft</span>
+        </a>
+      </li><li class="card" data-type="rent" data-district="Harbour Rise" data-beds="3">
+        <a href="courtyard-townhouse.html">
+          <span class="frame"><img src="photos/townhouse-sm.webp" srcset="photos/townhouse-sm.webp 800w, photos/townhouse.webp 1600w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" width="1600" height="1067" loading="lazy" alt="A paved path between modern townhouses with planted beds."><span class="tag">To rent</span></span>
+          <span class="card-head"><h3>Courtyard Townhouse</h3><span class="price">$3,600 a month</span></span>
+          <span class="meta">Harbour Rise · 3 bed · 2 bath · 1,520 sq ft</span>
+        </a>
+      </li></ul>
+      <div class="empty" id="empty" hidden><p>No homes match those filters.</p><button class="button ghost" type="button" id="clear">Clear filters</button></div>
+    </div>
+  </section>
+  <section class="close section" aria-labelledby="close-title">
+    <div class="wrap">
+      <div class="close-card">
+        <div class="close-copy"><h2 id="close-title">Not seeing the right one? <em>Tell us what you need.</em></h2><p>Most of our homes are shown to people on our list before they go online.</p><a class="button" href="contact.html">Tell us what you need</a></div>
+        <div class="close-photo"><img src="photos/bungalow-sm.webp" srcset="photos/bungalow-sm.webp 800w, photos/bungalow.webp 1600w" sizes="(max-width: 960px) 92vw, 46vw" width="1600" height="1067" loading="lazy" alt="A modern single-storey house with a double garage and a paved driveway."></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Aubrell</a>
+      <p>Homes to buy and rent in five coastal districts. Every viewing is led by the agent who listed the home.</p>
+    </div>
+    <ul>
+      <li><a href="properties.html?type=buy">Buy</a></li><li><a href="properties.html?type=rent">Rent</a></li><li><a href="about.html">About</a></li>
+      <li><a href="agents.html">Agents</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="wrap small-print">
+    <p>Aubrell is a fictional agency made for a design portfolio. Homes, prices and people are examples.</p>
+    <p>Photos: Unsplash and StockSnap contributors.</p>
+  </div>
+</footer>
+</body>
+</html>

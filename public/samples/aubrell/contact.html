@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Book a viewing or ask a question | Aubrell</title>
+  <meta name="description" content="Book a viewing, ask about a home or get your own home valued. We reply within a working day.">
+  <meta name="theme-color" content="#f5f4ef">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="aubrell"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Aubrell</a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="properties.html">Properties</a><a href="about.html">About</a><a href="agents.html">Agents</a><a href="blog.html">Blog</a></nav>
+    <a class="button small" href="contact.html">Book a viewing</a>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main"><a href="index.html">Home</a><a href="properties.html">Properties</a><a href="about.html">About</a><a href="agents.html">Agents</a><a href="blog.html">Blog</a><a class="button" href="contact.html">Book a viewing</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+
+  <section class="section contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+        <p class="eyebrow">Contact</p>
+        <h1 id="contact-title">Tell us when. <em>We will open the door.</em></h1>
+        <p class="lede">Book a viewing, ask about a home or get your own home valued. We reply within a working day.</p>
+        <dl class="office-info">
+          <div><dt>Office</dt><dd>Quay Steps, Old Quay</dd></div>
+          <div><dt>Open</dt><dd>Monday to Saturday, 9 am to 6 pm</dd></div>
+          <div><dt>Viewings</dt><dd>Seven days, 9 am to 7 pm</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:hello@aubrell.example">hello@aubrell.example</a></dd></div>
+        </dl>
+      </div>
+      <div class="contact-form">
+        <form id="contact" novalidate>
+          <fieldset class="seg wide"><legend>I would like to</legend>
+            <label><input type="radio" name="reason" value="viewing" checked><span>Book a viewing</span></label>
+            <label><input type="radio" name="reason" value="question"><span>Ask a question</span></label>
+            <label><input type="radio" name="reason" value="valuation"><span>Value my home</span></label>
+          </fieldset>
+          <div class="field" data-for="viewing"><label for="home">Which home?</label><select id="home" name="home" aria-describedby="home-err"><option value="">Choose a home</option><option value="Cliff House">Cliff House, Larch Hill</option><option value="Courtyard Villa">Courtyard Villa, Old Quay</option><option value="Lamplight House">Lamplight House, Millbrook</option><option value="Garden Bungalow">Garden Bungalow, Millbrook</option><option value="Sea Cottage">Sea Cottage, The Strand</option><option value="Lake Cabin">Lake Cabin, Larch Hill</option><option value="Roofline House">Roofline House, Harbour Rise</option><option value="Studio 791">Studio 791, Harbour Rise</option><option value="Balcony Flat">Balcony Flat, Old Quay</option><option value="Courtyard Townhouse">Courtyard Townhouse, Harbour Rise</option></select><p class="error" id="home-err"></p></div>
+          <div class="field"><label for="agent">Agent</label><select id="agent" name="agent"><option value="">Whoever covers it</option><option value="maren">Maren Holt</option><option value="teo">Teo Varga</option><option value="petra">Petra Lund</option><option value="callum">Callum Fay</option></select></div>
+          <div class="field" data-for="viewing"><label for="cday">Preferred day</label><select id="cday" name="day" class="days"><option>Weekday</option><option>Saturday</option><option>Sunday</option></select></div>
+          <div class="two">
+            <div class="field"><label for="cname">Your name</label><input id="cname" name="name" autocomplete="name" aria-describedby="cname-err" data-missing="Add your name so we know who to reply to."><p class="error" id="cname-err"></p></div>
+            <div class="field"><label for="cemail">Email</label><input id="cemail" name="email" type="email" autocomplete="email" aria-describedby="cemail-err" data-missing="Add an email so we can reply." data-wrong="Check the email. It needs an @ and a domain, like name@mail.com."><p class="error" id="cemail-err"></p></div>
+          </div>
+          <div class="field"><label for="msg">Anything we should know? <span class="opt">Optional</span></label><textarea id="msg" name="message" rows="4"></textarea></div>
+          <button class="button" type="submit">Send my request</button>
+          <p class="note">This is a demo. Nothing is sent.</p>
+        </form>
+        <div class="done" tabindex="-1" hidden><h2>Request received.</h2><p class="done-text"></p><button class="button ghost" type="button">Send another</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Aubrell</a>
+      <p>Homes to buy and rent in five coastal districts. Every viewing is led by the agent who listed the home.</p>
+    </div>
+    <ul>
+      <li><a href="properties.html?type=buy">Buy</a></li><li><a href="properties.html?type=rent">Rent</a></li><li><a href="about.html">About</a></li>
+      <li><a href="agents.html">Agents</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="wrap small-print">
+    <p>Aubrell is a fictional agency made for a design portfolio. Homes, prices and people are examples.</p>
+    <p>Photos: Unsplash and StockSnap contributors.</p>
+  </div>
+</footer>
+</body>
+</html>
