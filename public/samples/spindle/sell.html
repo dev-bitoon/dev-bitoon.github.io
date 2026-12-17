@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sell your records | Spindle &amp; Sleeve</title>
+  <meta name="description" content="Get a rough estimate for your record collection and book a valuation.">
+  <meta name="theme-color" content="#0c0b0b">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/rubik-mono-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/intertight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="spindle"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="30" height="30" alt=""><span>Spindle<br>&amp; Sleeve</span></a>
+    <nav class="nav" aria-label="Main"><a href="shop.html">Shop</a><a href="sell.html" aria-current=page>Sell</a><a href="nights.html">Listening nights</a><a href="grading.html">Grading</a></nav>
+    <div class="bar-end">
+      <a class="crate-link" href="crate.html"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7h14l-1.4 9.2a1.5 1.5 0 0 1-1.5 1.3H5.9a1.5 1.5 0 0 1-1.5-1.3L3 7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 7V5.5a3.5 3.5 0 0 1 7 0V7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="crate-word">Crate</span><span class="crate-count" data-crate-count>0</span><span class="sr-only"> records</span></a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main"><a href="shop.html">Shop</a><a href="sell.html" aria-current=page>Sell</a><a href="nights.html">Listening nights</a><a href="grading.html">Grading</a><a href="crate.html">Crate</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-head split-head">
+  <div class="wrap sh-grid">
+    <div>
+      <p class="tag">Sell your records</p>
+      <h1>Your boxes, <span class="outline">priced fairly</span></h1>
+      <p class="lede">Tell us roughly what you have and get a ballpark now. We confirm the real offer after we clean and play every record.</p>
+    </div>
+    <div class="sh-pic"><img class="" src="photos/spines.webp" srcset="photos/spines-sm.webp 900w, photos/spines.webp 1800w" sizes="(max-width: 800px) 100vw, 50vw" alt="A long row of record spines on a shelf" decoding="async"></div>
+  </div>
+</section>
+<section class="sec est-sec" aria-labelledby="est-title">
+  <div class="wrap est-grid">
+    <form class="est" data-estimate aria-labelledby="est-title">
+      <h2 id="est-title">Rough estimate</h2>
+      <div class="field"><label for="e-count">How many records? <b data-count-out>60</b></label><input id="e-count" type="range" min="10" max="500" step="10" value="60"></div>
+      <div class="field"><label for="e-genre">Mostly</label><select id="e-genre">
+        <option value="4">A mix of everything</option><option value="6">Jazz</option><option value="6">Soul and funk</option><option value="5">Hip-hop and R&amp;B</option><option value="4.5">Electronic</option><option value="3.5">Rock and indie</option><option value="3">Folk and country</option><option value="2">Easy listening and classical</option>
+      </select></div>
+      <fieldset class="field"><legend>Most of them look</legend><div class="radios">
+        <label><input type="radio" name="cond" value="1.4"> Barely played</label>
+        <label><input type="radio" name="cond" value="1" checked> Played, but cared for</label>
+        <label><input type="radio" name="cond" value=".55"> Well loved</label>
+      </div></fieldset>
+      <fieldset class="field"><legend>Paid as</legend><div class="radios">
+        <label><input type="radio" name="pay" value="1" checked> Cash</label>
+        <label><input type="radio" name="pay" value="1.3"> Shop credit, 30% more</label>
+      </div></fieldset>
+    </form>
+    <div class="est-out" aria-live="polite">
+      <p class="tag">Ballpark offer</p>
+      <p class="est-num" data-est>$190 to $310</p>
+      <p>Most collections land in this range. A few rare pressings can move it a lot, in your favour.</p>
+      <a class="button" href="#book">Book a valuation</a>
+    </div>
+  </div>
+</section>
+<section class="sec book-sec" id="book" aria-labelledby="book-title">
+  <div class="wrap book-grid">
+    <div>
+      <h2 id="book-title">Book a valuation</h2>
+      <ol class="mini-steps"><li>Pick drop-off or collection.</li><li>We clean and play everything within 3 days.</li><li>You get an itemised offer. Say no and we return them, free.</li></ol>
+    </div>
+    <div class="form-card">
+      <form data-demo-form novalidate>
+        <p class="demo-note">This is a demo form. Nothing is sent.</p>
+        <div class="field"><label for="s-name">Your name</label><input id="s-name" name="name" autocomplete="name" required aria-describedby="s-name-err"><p class="err" id="s-name-err" hidden></p></div>
+        <div class="field"><label for="s-email">Email</label><input id="s-email" name="email" type="email" autocomplete="email" required aria-describedby="s-email-err"><p class="err" id="s-email-err" hidden></p></div>
+        <fieldset class="field"><legend>How should we get them?</legend><div class="radios">
+          <label><input type="radio" name="how" value="drop" checked> I will drop them off</label>
+          <label><input type="radio" name="how" value="collect"> Collect them, over 100 records</label>
+        </div></fieldset>
+        <button type="submit" class="button">Book my valuation</button>
+      </form>
+      <div class="done" data-done hidden tabindex="-1"><h3>Booked, in the demo</h3><p>Nothing was sent. In the real shop, you would now get an email to pick a day.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="index.html"><img src="mark.svg" width="26" height="26" alt=""><span>Spindle &amp; Sleeve</span></a>
+      <nav class="foot-links" aria-label="Footer"><a href="shop.html">Shop</a><a href="sell.html" aria-current=page>Sell</a><a href="nights.html">Listening nights</a><a href="grading.html">Grading</a><a href="credits.html">Photo credits</a></nav>
+    </div>
+    <div class="foot-small">
+      <p>Spindle &amp; Sleeve is a fictional record shop made for a design portfolio. Artists, records, prices and events are invented, and nothing is sold.</p>
+      <p>Photos from Unsplash. Fonts: Rubik Mono One, Inter Tight and IBM Plex Mono, SIL Open Font License.</p>
+    </div>
+  </div>
+</footer>
+<p id="live" class="sr-only" aria-live="polite"></p>
+</body>
+</html>

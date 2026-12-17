@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shop records | Spindle &amp; Sleeve</title>
+  <meta name="description" content="Browse new and used records by genre, condition and price.">
+  <meta name="theme-color" content="#0c0b0b">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/rubik-mono-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/intertight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="spindle"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="30" height="30" alt=""><span>Spindle<br>&amp; Sleeve</span></a>
+    <nav class="nav" aria-label="Main"><a href="shop.html" aria-current=page>Shop</a><a href="sell.html">Sell</a><a href="nights.html">Listening nights</a><a href="grading.html">Grading</a></nav>
+    <div class="bar-end">
+      <a class="crate-link" href="crate.html"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7h14l-1.4 9.2a1.5 1.5 0 0 1-1.5 1.3H5.9a1.5 1.5 0 0 1-1.5-1.3L3 7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 7V5.5a3.5 3.5 0 0 1 7 0V7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="crate-word">Crate</span><span class="crate-count" data-crate-count>0</span><span class="sr-only"> records</span></a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main"><a href="shop.html" aria-current=page>Shop</a><a href="sell.html">Sell</a><a href="nights.html">Listening nights</a><a href="grading.html">Grading</a><a href="crate.html">Crate</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="tag">The racks</p>
+    <h1>Every record, <span class="outline">played</span> before it is priced</h1>
+    <p class="lede">New pressings and graded second-hand records. This demo rack holds 24 of them.</p>
+  </div>
+</section>
+<section class="sec shop-sec" aria-label="Records">
+  <div class="wrap">
+    <div class="filters">
+      <div class="search"><label class="sr-only" for="q">Search artists and titles</label><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m12.2 12.2 3.8 3.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search artist or title" autocomplete="off"></div>
+      <div class="chips" role="group" aria-label="Genre"><button type="button" class="chip" data-genre="all" aria-pressed="true">All</button><button type="button" class="chip" data-genre="electronic" aria-pressed="false">Electronic</button><button type="button" class="chip" data-genre="ambient" aria-pressed="false">Ambient</button><button type="button" class="chip" data-genre="jazz" aria-pressed="false">Jazz</button><button type="button" class="chip" data-genre="soul" aria-pressed="false">Soul &amp; Funk</button><button type="button" class="chip" data-genre="hiphop" aria-pressed="false">Hip-hop &amp; R&amp;B</button><button type="button" class="chip" data-genre="indie" aria-pressed="false">Indie &amp; Rock</button><button type="button" class="chip" data-genre="folk" aria-pressed="false">Folk</button></div>
+      <div class="filter-row">
+        <div class="seg" role="group" aria-label="Condition">
+          <button type="button" data-cond="all" aria-pressed="true">All</button><button type="button" data-cond="new" aria-pressed="false">New</button><button type="button" data-cond="used" aria-pressed="false">Used</button>
+        </div>
+        <label class="range"><span>Up to <b data-max-out>$50</b></span><input type="range" min="20" max="50" step="1" value="50" data-max></label>
+        <label class="sort"><span>Sort</span><select data-sort><option value="order">Newest in</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="artist">Artist, A to Z</option></select></label>
+      </div>
+    </div>
+    <p class="count" data-count aria-live="polite">Showing 24 records</p>
+    <ul class="rack" data-rack><li class="rcard" data-genre="electronic" data-cond="new" data-price="34" data-order="0" data-artist="Halcyon Static">
+  <a class="sleeve" href="r-night-bus-theory.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#a8333f" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c01-sm.webp)"></span></span><div class="cover l1" style="--ink:#ffffff;--tf:10.5cqi" aria-hidden="true"><img src="photos/c01-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Halcyon Static</span><span class="c-t">Night Bus Theory</span></span><span class="c-n">LO-100</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Halcyon Static</p>
+    <h2 class="rc-title"><a href="r-night-bus-theory.html">Night Bus Theory</a></h2>
+    <p class="rc-meta"><span class="grade new">New</span>Electronic</p>
+  </div>
+  <div class="rc-buy"><span class="price">$34</span><button type="button" class="add" data-add="night-bus-theory"><span class="lbl">Add</span><span class="sr-only"> Night Bus Theory to crate</span></button></div>
+</li><li class="rcard" data-genre="electronic" data-cond="used" data-price="29" data-order="1" data-artist="Pale Arcade">
+  <a class="sleeve" href="r-overpass-hymns.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#4a4552" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c02-sm.webp)"></span></span><div class="cover l2" style="--ink:#ffffff;--tf:8.5cqi" aria-hidden="true"><img src="photos/c02-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Pale Arcade</span><span class="c-t">Overpass Hymns</span></span><span class="c-n">NI-107</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Pale Arcade</p>
+    <h2 class="rc-title"><a href="r-overpass-hymns.html">Overpass Hymns</a></h2>
+    <p class="rc-meta"><span class="grade">NM</span>Electronic</p>
+  </div>
+  <div class="rc-buy"><span class="price">$29</span><button type="button" class="add" data-add="overpass-hymns"><span class="lbl">Add</span><span class="sr-only"> Overpass Hymns to crate</span></button></div>
+</li><li class="rcard" data-genre="soul" data-cond="used" data-price="46" data-order="2" data-artist="The Velvet Ledger">
+  <a class="sleeve" href="r-slow-burn-society.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#111111" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c03-sm.webp)"></span></span><div class="cover l3" style="--ink:#ffffff;--tf:13cqi" aria-hidden="true"><img src="photos/c03-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">The Velvet Ledger</span><span class="c-t">Slow Burn Society</span></span><span class="c-n">BR-114</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">The Velvet Ledger</p>
+    <h2 class="rc-title"><a href="r-slow-burn-society.html">Slow Burn Society</a></h2>
+    <p class="rc-meta"><span class="grade">VG+</span>Soul &amp; Funk</p>
+  </div>
+  <div class="rc-buy"><span class="price">$46</span><button type="button" class="add" data-add="slow-burn-society"><span class="lbl">Add</span><span class="sr-only"> Slow Burn Society to crate</span></button></div>
+</li><li class="rcard" data-genre="ambient" data-cond="new" data-price="31" data-order="3" data-artist="Coral Index">
+  <a class="sleeve" href="r-breathing-room.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#d58fa9" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c04-sm.webp)"></span></span><div class="cover l4" style="--ink:#ffffff;--tf:6.6cqi" aria-hidden="true"><img src="photos/c04-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Coral Index</span><span class="c-t">Breathing Room</span></span><span class="c-n">FI-121</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Coral Index</p>
+    <h2 class="rc-title"><a href="r-breathing-room.html">Breathing Room</a></h2>
+    <p class="rc-meta"><span class="grade new">New</span>Ambient</p>
+  </div>
+  <div class="rc-buy"><span class="price">$31</span><button type="button" class="add" data-add="breathing-room"><span class="lbl">Add</span><span class="sr-only"> Breathing Room to crate</span></button></div>
+</li><li class="rcard" data-genre="ambient" data-cond="used" data-price="27" data-order="4" data-artist="Saltmarsh">
+  <a class="sleeve" href="r-long-light.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#d9d3c4" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c05-sm.webp)"></span></span><div class="cover l1 ink-dark" style="--ink:#241e17;--tf:10.5cqi" aria-hidden="true"><img src="photos/c05-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Saltmarsh</span><span class="c-t">Long Light</span></span><span class="c-n">FI-128</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Saltmarsh</p>
+    <h2 class="rc-title"><a href="r-long-light.html">Long Light</a></h2>
+    <p class="rc-meta"><span class="grade">NM</span>Ambient</p>
+  </div>
+  <div class="rc-buy"><span class="price">$27</span><button type="button" class="add" data-add="long-light"><span class="lbl">Add</span><span class="sr-only"> Long Light to crate</span></button></div>
+</li><li class="rcard" data-genre="folk" data-cond="used" data-price="24" data-order="5" data-artist="June Harrow &amp; the Low Fires">
+  <a class="sleeve" href="r-dry-country.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#c4682f" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c06-sm.webp)"></span></span><div class="cover l1" style="--ink:#ffffff;--tf:10.5cqi" aria-hidden="true"><img src="photos/c06-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">June Harrow &amp; the Low Fires</span><span class="c-t">Dry Country</span></span><span class="c-n">ST-135</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">June Harrow &amp; the Low Fires</p>
+    <h2 class="rc-title"><a href="r-dry-country.html">Dry Country</a></h2>
+    <p class="rc-meta"><span class="grade">VG+</span>Folk</p>
+  </div>
+  <div class="rc-buy"><span class="price">$24</span><button type="button" class="add" data-add="dry-country"><span class="lbl">Add</span><span class="sr-only"> Dry Country to crate</span></button></div>
+</li><li class="rcard" data-genre="indie" data-cond="new" data-price="30" data-order="6" data-artist="Tidewatcher">
+  <a class="sleeve" href="r-shallows.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#2f6f78" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c07-sm.webp)"></span></span><div class="cover l3" style="--ink:#ffffff;--tf:12.21cqi" aria-hidden="true"><img src="photos/c07-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Tidewatcher</span><span class="c-t">Shallows</span></span><span class="c-n">LO-142</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Tidewatcher</p>
+    <h2 class="rc-title"><a href="r-shallows.html">Shallows</a></h2>
+    <p class="rc-meta"><span class="grade new">New</span>Indie &amp; Rock</p>
+  </div>
+  <div class="rc-buy"><span class="price">$30</span><button type="button" class="add" data-add="shallows"><span class="lbl">Add</span><span class="sr-only"> Shallows to crate</span></button></div>
+</li><li class="rcard" data-genre="soul" data-cond="used" data-price="38" data-order="7" data-artist="Cass Delarue">
+  <a class="sleeve" href="r-coastline-lover.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#111111" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c08-sm.webp)"></span></span><div class="cover l2" style="--ink:#ffffff;--tf:7.75cqi" aria-hidden="true"><img src="photos/c08-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Cass Delarue</span><span class="c-t">Coastline Lover</span></span><span class="c-n">BR-149</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Cass Delarue</p>
+    <h2 class="rc-title"><a href="r-coastline-lover.html">Coastline Lover</a></h2>
+    <p class="rc-meta"><span class="grade">VG</span>Soul &amp; Funk</p>
+  </div>
+  <div class="rc-buy"><span class="price">$38</span><button type="button" class="add" data-add="coastline-lover"><span class="lbl">Add</span><span class="sr-only"> Coastline Lover to crate</span></button></div>
+</li><li class="rcard" data-genre="hiphop" data-cond="used" data-price="28" data-order="8" data-artist="Lowkey Atlas">
+  <a class="sleeve" href="r-palms-in-winter.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#111111" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c09-sm.webp)"></span></span><div class="cover l5" style="--ink:#ffffff;--tf:14cqi" aria-hidden="true"><img src="photos/c09-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Lowkey Atlas</span><span class="c-t">Palms in Winter</span></span><span class="c-n">ST-156</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Lowkey Atlas</p>
+    <h2 class="rc-title"><a href="r-palms-in-winter.html">Palms in Winter</a></h2>
+    <p class="rc-meta"><span class="grade">NM</span>Hip-hop &amp; R&amp;B</p>
+  </div>
+  <div class="rc-buy"><span class="price">$28</span><button type="button" class="add" data-add="palms-in-winter"><span class="lbl">Add</span><span class="sr-only"> Palms in Winter to crate</span></button></div>
+</li><li class="rcard" data-genre="jazz" data-cond="used" data-price="42" data-order="9" data-artist="The Ferro Quartet">
+  <a class="sleeve" href="r-after-hours-at-the-lumen.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#111111" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c10-sm.webp)"></span></span><div class="cover l4" style="--ink:#ffffff;--tf:6.6cqi" aria-hidden="true"><img src="photos/c10-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">The Ferro Quartet</span><span class="c-t">After Hours at the Lumen</span></span><span class="c-n">BR-163</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">The Ferro Quartet</p>
+    <h2 class="rc-title"><a href="r-after-hours-at-the-lumen.html">After Hours at the Lumen</a></h2>
+    <p class="rc-meta"><span class="grade">VG+</span>Jazz</p>
+  </div>
+  <div class="rc-buy"><span class="price">$42</span><button type="button" class="add" data-add="after-hours-at-the-lumen"><span class="lbl">Add</span><span class="sr-only"> After Hours at the Lumen to crate</span></button></div>
+</li><li class="rcard" data-genre="folk" data-cond="new" data-price="26" data-order="10" data-artist="Wren Halloway">
+  <a class="sleeve" href="r-pressed-flowers.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#e9e1cf" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c11-sm.webp)"></span></span><div class="cover l2" style="--ink:#f1e9da;--tf:8.5cqi" aria-hidden="true"><img src="photos/c11-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Wren Halloway</span><span class="c-t">Pressed Flowers</span></span><span class="c-n">FI-170</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Wren Halloway</p>
+    <h2 class="rc-title"><a href="r-pressed-flowers.html">Pressed Flowers</a></h2>
+    <p class="rc-meta"><span class="grade new">New</span>Folk</p>
+  </div>
+  <div class="rc-buy"><span class="price">$26</span><button type="button" class="add" data-add="pressed-flowers"><span class="lbl">Add</span><span class="sr-only"> Pressed Flowers to crate</span></button></div>
+</li><li class="rcard" data-genre="jazz" data-cond="new" data-price="33" data-order="11" data-artist="Odessa Fray">
+  <a class="sleeve" href="r-golden-room.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#c39a3a" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c12-sm.webp)"></span></span><div class="cover l1" style="--ink:#ffffff;--tf:10.5cqi" aria-hidden="true"><img src="photos/c12-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Odessa Fray</span><span class="c-t">Golden Room</span></span><span class="c-n">NI-177</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Odessa Fray</p>
+    <h2 class="rc-title"><a href="r-golden-room.html">Golden Room</a></h2>
+    <p class="rc-meta"><span class="grade new">New</span>Jazz</p>
+  </div>
+  <div class="rc-buy"><span class="price">$33</span><button type="button" class="add" data-add="golden-room"><span class="lbl">Add</span><span class="sr-only"> Golden Room to crate</span></button></div>
+</li><li class="rcard" data-genre="electronic" data-cond="used" data-price="25" data-order="12" data-artist="Concrete Choir">
+  <a class="sleeve" href="r-public-works.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#8a8780" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c13-sm.webp)"></span></span><div class="cover l5 ink-dark" style="--ink:#1c1c1c;--tf:14cqi" aria-hidden="true"><img src="photos/c13-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Concrete Choir</span><span class="c-t">Public Works</span></span><span class="c-n">NI-184</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Concrete Choir</p>
+    <h2 class="rc-title"><a href="r-public-works.html">Public Works</a></h2>
+    <p class="rc-meta"><span class="grade">VG+</span>Electronic</p>
+  </div>
+  <div class="rc-buy"><span class="price">$25</span><button type="button" class="add" data-add="public-works"><span class="lbl">Add</span><span class="sr-only"> Public Works to crate</span></button></div>
+</li><li class="rcard" data-genre="hiphop" data-cond="new" data-price="30" data-order="13" data-artist="Block Letters">
+  <a class="sleeve" href="r-grid-lock.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#111111" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c14-sm.webp)"></span></span><div class="cover l3" style="--ink:#ffffff;--tf:13cqi" aria-hidden="true"><img src="photos/c14-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Block Letters</span><span class="c-t">Grid Lock</span></span><span class="c-n">ST-191</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Block Letters</p>
+    <h2 class="rc-title"><a href="r-grid-lock.html">Grid Lock</a></h2>
+    <p class="rc-meta"><span class="grade new">New</span>Hip-hop &amp; R&amp;B</p>
+  </div>
+  <div class="rc-buy"><span class="price">$30</span><button type="button" class="add" data-add="grid-lock"><span class="lbl">Add</span><span class="sr-only"> Grid Lock to crate</span></button></div>
+</li><li class="rcard" data-genre="ambient" data-cond="used" data-price="22" data-order="14" data-artist="Northern Static">
+  <a class="sleeve" href="r-pinewater.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#3f5a4a" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c15-sm.webp)"></span></span><div class="cover l4" style="--ink:#ffffff;--tf:6.6cqi" aria-hidden="true"><img src="photos/c15-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Northern Static</span><span class="c-t">Pinewater</span></span><span class="c-n">FI-198</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Northern Static</p>
+    <h2 class="rc-title"><a href="r-pinewater.html">Pinewater</a></h2>
+    <p class="rc-meta"><span class="grade">VG</span>Ambient</p>
+  </div>
+  <div class="rc-buy"><span class="price">$22</span><button type="button" class="add" data-add="pinewater"><span class="lbl">Add</span><span class="sr-only"> Pinewater to crate</span></button></div>
+</li><li class="rcard" data-genre="indie" data-cond="used" data-price="23" data-order="15" data-artist="The Lantern Years">
+  <a class="sleeve" href="r-soft-weather.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#e3b8c6" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c16-sm.webp)"></span></span><div class="cover l2 ink-dark" style="--ink:#2a2224;--tf:8.5cqi" aria-hidden="true"><img src="photos/c16-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">The Lantern Years</span><span class="c-t">Soft Weather</span></span><span class="c-n">LO-205</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">The Lantern Years</p>
+    <h2 class="rc-title"><a href="r-soft-weather.html">Soft Weather</a></h2>
+    <p class="rc-meta"><span class="grade">VG+</span>Indie &amp; Rock</p>
+  </div>
+  <div class="rc-buy"><span class="price">$23</span><button type="button" class="add" data-add="soft-weather"><span class="lbl">Add</span><span class="sr-only"> Soft Weather to crate</span></button></div>
+</li><li class="rcard" data-genre="jazz" data-cond="used" data-price="39" data-order="16" data-artist="Kaleido Trio">
+  <a class="sleeve" href="r-pour.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#3d6b9c" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c17-sm.webp)"></span></span><div class="cover l5" style="--ink:#ffffff;--tf:14cqi" aria-hidden="true"><img src="photos/c17-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Kaleido Trio</span><span class="c-t">Pour</span></span><span class="c-n">BR-212</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Kaleido Trio</p>
+    <h2 class="rc-title"><a href="r-pour.html">Pour</a></h2>
+    <p class="rc-meta"><span class="grade">NM</span>Jazz</p>
+  </div>
+  <div class="rc-buy"><span class="price">$39</span><button type="button" class="add" data-add="pour"><span class="lbl">Add</span><span class="sr-only"> Pour to crate</span></button></div>
+</li><li class="rcard" data-genre="soul" data-cond="new" data-price="35" data-order="17" data-artist="Brass Mirage">
+  <a class="sleeve" href="r-molten.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#b8913f" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c18-sm.webp)"></span></span><div class="cover l1" style="--ink:#ffffff;--tf:10.5cqi" aria-hidden="true"><img src="photos/c18-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Brass Mirage</span><span class="c-t">Molten</span></span><span class="c-n">NI-219</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Brass Mirage</p>
+    <h2 class="rc-title"><a href="r-molten.html">Molten</a></h2>
+    <p class="rc-meta"><span class="grade new">New</span>Soul &amp; Funk</p>
+  </div>
+  <div class="rc-buy"><span class="price">$35</span><button type="button" class="add" data-add="molten"><span class="lbl">Add</span><span class="sr-only"> Molten to crate</span></button></div>
+</li><li class="rcard" data-genre="ambient" data-cond="new" data-price="32" data-order="18" data-artist="Lune Departure">
+  <a class="sleeve" href="r-waxing.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#2e3f68" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c19-sm.webp)"></span></span><div class="cover l3" style="--ink:#ffffff;--tf:13cqi" aria-hidden="true"><img src="photos/c19-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Lune Departure</span><span class="c-t">Waxing</span></span><span class="c-n">FI-226</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Lune Departure</p>
+    <h2 class="rc-title"><a href="r-waxing.html">Waxing</a></h2>
+    <p class="rc-meta"><span class="grade new">New</span>Ambient</p>
+  </div>
+  <div class="rc-buy"><span class="price">$32</span><button type="button" class="add" data-add="waxing"><span class="lbl">Add</span><span class="sr-only"> Waxing to crate</span></button></div>
+</li><li class="rcard" data-genre="indie" data-cond="used" data-price="21" data-order="19" data-artist="Chlorine Kids">
+  <a class="sleeve" href="r-lane-six.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#5fa8b0" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c20-sm.webp)"></span></span><div class="cover l4" style="--ink:#ffffff;--tf:6.6cqi" aria-hidden="true"><img src="photos/c20-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Chlorine Kids</span><span class="c-t">Lane Six</span></span><span class="c-n">ST-233</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Chlorine Kids</p>
+    <h2 class="rc-title"><a href="r-lane-six.html">Lane Six</a></h2>
+    <p class="rc-meta"><span class="grade">VG</span>Indie &amp; Rock</p>
+  </div>
+  <div class="rc-buy"><span class="price">$21</span><button type="button" class="add" data-add="lane-six"><span class="lbl">Add</span><span class="sr-only"> Lane Six to crate</span></button></div>
+</li><li class="rcard" data-genre="electronic" data-cond="used" data-price="28" data-order="20" data-artist="Deep End Society">
+  <a class="sleeve" href="r-breath-hold.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#5a8fb8" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c21-sm.webp)"></span></span><div class="cover l2" style="--ink:#ffffff;--tf:8.5cqi" aria-hidden="true"><img src="photos/c21-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Deep End Society</span><span class="c-t">Breath Hold</span></span><span class="c-n">LO-240</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Deep End Society</p>
+    <h2 class="rc-title"><a href="r-breath-hold.html">Breath Hold</a></h2>
+    <p class="rc-meta"><span class="grade">NM</span>Electronic</p>
+  </div>
+  <div class="rc-buy"><span class="price">$28</span><button type="button" class="add" data-add="breath-hold"><span class="lbl">Add</span><span class="sr-only"> Breath Hold to crate</span></button></div>
+</li><li class="rcard" data-genre="electronic" data-cond="new" data-price="36" data-order="21" data-artist="Mercury Bloom">
+  <a class="sleeve" href="r-liquid-metal-dreams.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#a9a9a9" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c22-sm.webp)"></span></span><div class="cover l3" style="--ink:#ffffff;--tf:13cqi" aria-hidden="true"><img src="photos/c22-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Mercury Bloom</span><span class="c-t">Liquid Metal Dreams</span></span><span class="c-n">NI-247</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Mercury Bloom</p>
+    <h2 class="rc-title"><a href="r-liquid-metal-dreams.html">Liquid Metal Dreams</a></h2>
+    <p class="rc-meta"><span class="grade new">New</span>Electronic</p>
+  </div>
+  <div class="rc-buy"><span class="price">$36</span><button type="button" class="add" data-add="liquid-metal-dreams"><span class="lbl">Add</span><span class="sr-only"> Liquid Metal Dreams to crate</span></button></div>
+</li><li class="rcard" data-genre="hiphop" data-cond="used" data-price="26" data-order="22" data-artist="Night Shift Radio">
+  <a class="sleeve" href="r-streetlight-psalms.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#5c5c5c" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c23-sm.webp)"></span></span><div class="cover l1" style="--ink:#ffffff;--tf:8.88cqi" aria-hidden="true"><img src="photos/c23-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Night Shift Radio</span><span class="c-t">Streetlight Psalms</span></span><span class="c-n">ST-254</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Night Shift Radio</p>
+    <h2 class="rc-title"><a href="r-streetlight-psalms.html">Streetlight Psalms</a></h2>
+    <p class="rc-meta"><span class="grade">VG+</span>Hip-hop &amp; R&amp;B</p>
+  </div>
+  <div class="rc-buy"><span class="price">$26</span><button type="button" class="add" data-add="streetlight-psalms"><span class="lbl">Add</span><span class="sr-only"> Streetlight Psalms to crate</span></button></div>
+</li><li class="rcard" data-genre="indie" data-cond="used" data-price="25" data-order="23" data-artist="Exit 49">
+  <a class="sleeve" href="r-long-exposure.html" tabindex="-1" aria-hidden="true"><span class="disc" style="--vc:#b54a4a" aria-hidden="true"><span class="disc-label" style="background-image:url(photos/c24-sm.webp)"></span></span><div class="cover l5" style="--ink:#ffffff;--tf:12.5cqi" aria-hidden="true"><img src="photos/c24-sm.webp" alt="" width="420" height="420" decoding="async" loading="lazy"><span class="c-txt"><span class="c-a">Exit 49</span><span class="c-t">Long Exposure</span></span><span class="c-n">LO-261</span></div></a>
+  <div class="rc-info">
+    <p class="rc-artist">Exit 49</p>
+    <h2 class="rc-title"><a href="r-long-exposure.html">Long Exposure</a></h2>
+    <p class="rc-meta"><span class="grade">NM</span>Indie &amp; Rock</p>
+  </div>
+  <div class="rc-buy"><span class="price">$25</span><button type="button" class="add" data-add="long-exposure"><span class="lbl">Add</span><span class="sr-only"> Long Exposure to crate</span></button></div>
+</li></ul>
+    <div class="no-match" data-empty hidden><p>Nothing in the rack matches that.</p><button type="button" class="button" data-reset>Show every record</button></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="index.html"><img src="mark.svg" width="26" height="26" alt=""><span>Spindle &amp; Sleeve</span></a>
+      <nav class="foot-links" aria-label="Footer"><a href="shop.html" aria-current=page>Shop</a><a href="sell.html">Sell</a><a href="nights.html">Listening nights</a><a href="grading.html">Grading</a><a href="credits.html">Photo credits</a></nav>
+    </div>
+    <div class="foot-small">
+      <p>Spindle &amp; Sleeve is a fictional record shop made for a design portfolio. Artists, records, prices and events are invented, and nothing is sold.</p>
+      <p>Photos from Unsplash. Fonts: Rubik Mono One, Inter Tight and IBM Plex Mono, SIL Open Font License.</p>
+    </div>
+  </div>
+</footer>
+<p id="live" class="sr-only" aria-live="polite"></p>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Summarise a spreadsheet in five findings | Promptyard</title>
+  <meta name="description" content="Reads pasted rows and reports what changed, with the number that proves each point.">
+  <meta name="theme-color" content="#f3f1eb">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="promptyard"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Promptyard</a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="library.html" aria-current=page>Library</a><a href="pricing.html">Pricing</a></nav>
+    <div class="bar-end">
+      <a class="button small" href="library.html">Browse prompts</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main"><a href="index.html">Home</a><a href="library.html" aria-current=page>Library</a><a href="pricing.html">Pricing</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="detail-head">
+  <div class="wrap">
+    <a class="text-link small back" href="library.html">← All prompts</a>
+    <span class="cat">Data</span>
+    <h1>Summarise a spreadsheet in five findings</h1>
+    <p class="lede">Reads pasted rows and reports what changed, with the number that proves each point.</p>
+  </div>
+</section>
+<section class="detail-body" aria-label="Prompt">
+  <div class="wrap detail">
+    <aside class="side" aria-labelledby="blanks-title">
+      <h2 id="blanks-title">Fill the blanks</h2>
+      <p class="side-hint">The prompt and the code update as you type. Leave a blank empty to keep its placeholder.</p>
+      <div class="field"><label for="f-audience">Who reads it</label><input id="f-audience" data-var="audience" value="the leadership team" autocomplete="off"></div><div class="field"><label for="f-count">Findings</label><input id="f-count" data-var="count" value="5" autocomplete="off"></div><div class="field"><label for="f-data">Rows (CSV)</label><textarea id="f-data" data-var="data" rows="6" placeholder="Paste here, or leave it and paste into your chat"></textarea></div>
+    </aside>
+    <div class="detail-main">
+      <article class="pcard light" aria-labelledby="ptitle">
+        <div class="pcard-top"><h2 id="ptitle">The prompt</h2><span class="meta">About 61 words</span><button type="button" class="copy" data-copy="ptext"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy prompt</span></button></div>
+        <pre class="ptext" id="ptext">Here is data as CSV. Write <mark class="v" data-v="count">5</mark> findings for <mark class="v" data-v="audience">the leadership team</mark>.
+
+Each finding is one sentence with the number that supports it. Put the most surprising finding first. Only use what is in the data; if a finding needs data that is missing, say what would be needed.
+
+Finish with one question the data raises but cannot answer.
+
+Data:
+<mark class="v empty" data-v="data">{{data}}</mark></pre>
+      </article>
+      <div class="code-card">
+  <div class="code-bar">
+    <div class="tabs" role="tablist" aria-label="Code language">
+      <button type="button" role="tab" id="d-t1" aria-controls="d-py" aria-selected="true">Python</button>
+      <button type="button" role="tab" id="d-t2" aria-controls="d-js" aria-selected="false" tabindex="-1">JavaScript</button>
+    </div>
+    <button type="button" class="copy" data-copy="@tab"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy code</span></button>
+  </div>
+  <div role="tabpanel" id="d-py" aria-labelledby="d-t1" tabindex="0"><pre class="code"><span class="k">import</span> os, requests
+
+API_URL = os.environ[<span class="s">"CHAT_API_URL"</span>]  <span class="c"># any chat API that takes messages</span>
+API_KEY = os.environ[<span class="s">"CHAT_API_KEY"</span>]
+MODEL = os.environ[<span class="s">"CHAT_MODEL"</span>]
+
+prompt = <span class="s">"""Here is data as CSV. Write <mark class="v" data-v="count">5</mark> findings for <mark class="v" data-v="audience">the leadership team</mark>.
+
+Each finding is one sentence with the number that supports it. Put the most surprising finding first. Only use what is in the data; if a finding needs data that is missing, say what would be needed.
+
+Finish with one question the data raises but cannot answer.
+
+Data:
+<mark class="v empty" data-v="data">{{data}}</mark>"""</span>
+
+reply = requests.post(
+    API_URL,
+    headers={<span class="s">"Authorization"</span>: <span class="s">f"Bearer {API_KEY}"</span>},
+    json={<span class="s">"model"</span>: MODEL, <span class="s">"messages"</span>: [{<span class="s">"role"</span>: <span class="s">"user"</span>, <span class="s">"content"</span>: prompt}]},
+    timeout=<span class="n">60</span>,
+)
+<span class="k">print</span>(reply.json())</pre></div>
+  <div role="tabpanel" id="d-js" aria-labelledby="d-t2" tabindex="0" hidden><pre class="code"><span class="k">const</span> { CHAT_API_URL, CHAT_API_KEY, CHAT_MODEL } = process.env <span class="c">// any chat API that takes messages</span>
+
+<span class="k">const</span> prompt = <span class="s">`Here is data as CSV. Write <mark class="v" data-v="count">5</mark> findings for <mark class="v" data-v="audience">the leadership team</mark>.
+
+Each finding is one sentence with the number that supports it. Put the most surprising finding first. Only use what is in the data; if a finding needs data that is missing, say what would be needed.
+
+Finish with one question the data raises but cannot answer.
+
+Data:
+<mark class="v empty" data-v="data">{{data}}</mark>`</span>
+
+<span class="k">const</span> res = <span class="k">await</span> fetch(CHAT_API_URL, {
+  method: <span class="s">"POST"</span>,
+  headers: { <span class="s">"Content-Type"</span>: <span class="s">"application/json"</span>, Authorization: <span class="s">`Bearer ${CHAT_API_KEY}`</span> },
+  body: JSON.stringify({ model: CHAT_MODEL, messages: [{ role: <span class="s">"user"</span>, content: prompt }] }),
+})
+console.log(<span class="k">await</span> res.json())</pre></div>
+</div>
+      <article class="ex-card" aria-labelledby="extitle">
+        <h2 id="extitle">What a good answer looks like</h2>
+        <pre>1. Returns doubled in March, from 41 to 86, and 70 of them were one product.
+2. Orders over $200 grew 18% while smaller orders stayed flat.
+
+Open question: did the March price change cause the returns?</pre>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="sec white" aria-labelledby="more-title">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="more-title">Prompts that pair well with this one</h2><a class="text-link" href="library.html">See all 12 prompts</a></div>
+    <ul class="grid3"><li class="lcard" data-cat="data">
+  <span class="cat">Data</span>
+  <h3><a href="p-survey-themes.html">Group open survey answers into themes</a></h3>
+  <p class="lc-sum">Names each theme, counts it, and quotes one real answer word for word.</p>
+  <p class="lc-prev" aria-hidden="true">These are answers to the survey question: &quot;What almost stopped you from signing up?&quot;
+
+Group them into at most 6 themes. For each theme, give a short name, how many answers belong to it, and…</p>
+  <pre hidden id="c-survey-themes">These are answers to the survey question: "What almost stopped you from signing up?"
+
+Group them into at most 6 themes. For each theme, give a short name, how many answers belong to it, and one answer quoted word for word. Put answers that fit nowhere under Other.
+
+Sort the themes from most to least common.
+
+Answers:
+{{answers}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-survey-themes.html">Fill the blanks<span class="sr-only">: Group open survey answers into themes</span></a><button type="button" class="copy ghost" data-copy="c-survey-themes" aria-label="Copy prompt: Group open survey answers into themes"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="support">
+  <span class="cat">Support</span>
+  <h3><a href="p-support-reply.html">Answer an upset customer without sounding scripted</a></h3>
+  <p class="lc-sum">Names the real problem, apologises once, and gives one next step within your policy.</p>
+  <p class="lc-prev" aria-hidden="true">Write a reply to the customer message below about our app.
+
+Start by naming their actual problem in their words. Apologise once, plainly. Give one clear next step and say when it will…</p>
+  <pre hidden id="c-support-reply">Write a reply to the customer message below about our app.
+
+Start by naming their actual problem in their words. Apologise once, plainly. Give one clear next step and say when it will happen. Follow this policy and never promise more: Refunds within 30 days of payment.
+
+Keep it under 120 words. Do not use stock phrases like "we value your feedback".
+
+Message:
+{{message}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-support-reply.html">Fill the blanks<span class="sr-only">: Answer an upset customer without sounding scripted</span></a><button type="button" class="copy ghost" data-copy="c-support-reply" aria-label="Copy prompt: Answer an upset customer without sounding scripted"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="support">
+  <span class="cat">Support</span>
+  <h3><a href="p-ticket-tags.html">Tag a support ticket by topic and urgency</a></h3>
+  <p class="lc-sum">Returns the tags as JSON, ready to paste into a script or a helpdesk rule.</p>
+  <p class="lc-prev" aria-hidden="true">Tag the support ticket below.
+
+Pick one topic from this list only: billing, login, bug, feature request, other. Pick the urgency: high if the customer cannot use the product or is losing…</p>
+  <pre hidden id="c-ticket-tags">Tag the support ticket below.
+
+Pick one topic from this list only: billing, login, bug, feature request, other. Pick the urgency: high if the customer cannot use the product or is losing money, medium if something is broken but has a workaround, low otherwise.
+
+Reply with JSON only, in this shape:
+{"topic": "...", "urgency": "...", "reason": "one short sentence"}
+
+Ticket:
+{{ticket}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-ticket-tags.html">Fill the blanks<span class="sr-only">: Tag a support ticket by topic and urgency</span></a><button type="button" class="copy ghost" data-copy="c-ticket-tags" aria-label="Copy prompt: Tag a support ticket by topic and urgency"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li></ul>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="index.html"><img src="mark.svg" width="24" height="24" alt="">Promptyard</a>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html">Home</a><a href="library.html" aria-current=page>Library</a><a href="pricing.html">Pricing</a><a href="join.html">Start Pro</a></nav>
+    </div>
+    <div class="foot-small">
+      <p>Promptyard is a fictional product made for a design portfolio. Prompts and code are examples.</p>
+      <p>Fonts: Geist, Instrument Serif and IBM Plex Mono, SIL Open Font License.</p>
+    </div>
+  </div>
+</footer>
+<p id="copy-live" class="sr-only" aria-live="polite"></p>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prepare for the five hardest objections | Promptyard</title>
+  <meta name="description" content="Lists the pushback this buyer is most likely to give, with an honest answer to each.">
+  <meta name="theme-color" content="#f3f1eb">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="promptyard"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Promptyard</a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="library.html" aria-current=page>Library</a><a href="pricing.html">Pricing</a></nav>
+    <div class="bar-end">
+      <a class="button small" href="library.html">Browse prompts</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main"><a href="index.html">Home</a><a href="library.html" aria-current=page>Library</a><a href="pricing.html">Pricing</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="detail-head">
+  <div class="wrap">
+    <a class="text-link small back" href="library.html">← All prompts</a>
+    <span class="cat">Sales</span>
+    <h1>Prepare for the five hardest objections</h1>
+    <p class="lede">Lists the pushback this buyer is most likely to give, with an honest answer to each.</p>
+  </div>
+</section>
+<section class="detail-body" aria-label="Prompt">
+  <div class="wrap detail">
+    <aside class="side" aria-labelledby="blanks-title">
+      <h2 id="blanks-title">Fill the blanks</h2>
+      <p class="side-hint">The prompt and the code update as you type. Leave a blank empty to keep its placeholder.</p>
+      <div class="field"><label for="f-product">What you sell</label><input id="f-product" data-var="product" value="scheduling software for clinics" autocomplete="off"></div><div class="field"><label for="f-buyer">Buyer</label><input id="f-buyer" data-var="buyer" value="a clinic manager with a tight budget" autocomplete="off"></div>
+    </aside>
+    <div class="detail-main">
+      <article class="pcard light" aria-labelledby="ptitle">
+        <div class="pcard-top"><h2 id="ptitle">The prompt</h2><span class="meta">About 72 words</span><button type="button" class="copy" data-copy="ptext"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy prompt</span></button></div>
+        <pre class="ptext" id="ptext">I sell <mark class="v" data-v="product">scheduling software for clinics</mark>. My next call is with <mark class="v" data-v="buyer">a clinic manager with a tight budget</mark>.
+
+List the five objections this buyer is most likely to raise, hardest first. For each one, write what they might actually say, why they would say it, and an honest answer in two or three sentences. If an objection is fair and we cannot answer it, say so and suggest what to offer instead.</pre>
+      </article>
+      <div class="code-card">
+  <div class="code-bar">
+    <div class="tabs" role="tablist" aria-label="Code language">
+      <button type="button" role="tab" id="d-t1" aria-controls="d-py" aria-selected="true">Python</button>
+      <button type="button" role="tab" id="d-t2" aria-controls="d-js" aria-selected="false" tabindex="-1">JavaScript</button>
+    </div>
+    <button type="button" class="copy" data-copy="@tab"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy code</span></button>
+  </div>
+  <div role="tabpanel" id="d-py" aria-labelledby="d-t1" tabindex="0"><pre class="code"><span class="k">import</span> os, requests
+
+API_URL = os.environ[<span class="s">"CHAT_API_URL"</span>]  <span class="c"># any chat API that takes messages</span>
+API_KEY = os.environ[<span class="s">"CHAT_API_KEY"</span>]
+MODEL = os.environ[<span class="s">"CHAT_MODEL"</span>]
+
+prompt = <span class="s">"""I sell <mark class="v" data-v="product">scheduling software for clinics</mark>. My next call is with <mark class="v" data-v="buyer">a clinic manager with a tight budget</mark>.
+
+List the five objections this buyer is most likely to raise, hardest first. For each one, write what they might actually say, why they would say it, and an honest answer in two or three sentences. If an objection is fair and we cannot answer it, say so and suggest what to offer instead."""</span>
+
+reply = requests.post(
+    API_URL,
+    headers={<span class="s">"Authorization"</span>: <span class="s">f"Bearer {API_KEY}"</span>},
+    json={<span class="s">"model"</span>: MODEL, <span class="s">"messages"</span>: [{<span class="s">"role"</span>: <span class="s">"user"</span>, <span class="s">"content"</span>: prompt}]},
+    timeout=<span class="n">60</span>,
+)
+<span class="k">print</span>(reply.json())</pre></div>
+  <div role="tabpanel" id="d-js" aria-labelledby="d-t2" tabindex="0" hidden><pre class="code"><span class="k">const</span> { CHAT_API_URL, CHAT_API_KEY, CHAT_MODEL } = process.env <span class="c">// any chat API that takes messages</span>
+
+<span class="k">const</span> prompt = <span class="s">`I sell <mark class="v" data-v="product">scheduling software for clinics</mark>. My next call is with <mark class="v" data-v="buyer">a clinic manager with a tight budget</mark>.
+
+List the five objections this buyer is most likely to raise, hardest first. For each one, write what they might actually say, why they would say it, and an honest answer in two or three sentences. If an objection is fair and we cannot answer it, say so and suggest what to offer instead.`</span>
+
+<span class="k">const</span> res = <span class="k">await</span> fetch(CHAT_API_URL, {
+  method: <span class="s">"POST"</span>,
+  headers: { <span class="s">"Content-Type"</span>: <span class="s">"application/json"</span>, Authorization: <span class="s">`Bearer ${CHAT_API_KEY}`</span> },
+  body: JSON.stringify({ model: CHAT_MODEL, messages: [{ role: <span class="s">"user"</span>, content: prompt }] }),
+})
+console.log(<span class="k">await</span> res.json())</pre></div>
+</div>
+      <article class="ex-card" aria-labelledby="extitle">
+        <h2 id="extitle">What a good answer looks like</h2>
+        <pre>1. "Our paper diary works fine."
+Why: switching costs time they don't have.
+Answer: It does work. The cost is the 40 minutes a day spent on calls to confirm bookings, which reminders handle for you.</pre>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="sec white" aria-labelledby="more-title">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="more-title">Prompts that pair well with this one</h2><a class="text-link" href="library.html">See all 12 prompts</a></div>
+    <ul class="grid3"><li class="lcard" data-cat="sales">
+  <span class="cat">Sales</span>
+  <h3><a href="p-call-recap.html">Write the follow-up email after a sales call</a></h3>
+  <p class="lc-sum">Recaps what the buyer said, not what you pitched, and ends on one next step.</p>
+  <p class="lc-prev" aria-hidden="true">Write a follow-up email to Sam after our sales call.
+
+Using the notes below, recap the two or three problems they described, in their words. Do not repeat our pitch. Propose one next step:…</p>
+  <pre hidden id="c-call-recap">Write a follow-up email to Sam after our sales call.
+
+Using the notes below, recap the two or three problems they described, in their words. Do not repeat our pitch. Propose one next step: a 30-minute demo for their operations lead. Offer two specific times.
+
+Keep it under 140 words, friendly and direct. Put the subject line first.
+
+Call notes:
+{{notes}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-call-recap.html">Fill the blanks<span class="sr-only">: Write the follow-up email after a sales call</span></a><button type="button" class="copy ghost" data-copy="c-call-recap" aria-label="Copy prompt: Write the follow-up email after a sales call"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="writing">
+  <span class="cat">Writing</span>
+  <h3><a href="p-plain-rewrite.html">Rewrite anything so a newcomer understands it</a></h3>
+  <p class="lc-sum">Keeps every fact, cuts the jargon, and lists anything it had to change.</p>
+  <p class="lc-prev" aria-hidden="true">Rewrite the text below for new customers. They are smart but new to this topic.
+
+Keep every fact and number. Replace jargon with everyday words, and explain a term in a few words when it…</p>
+  <pre hidden id="c-plain-rewrite">Rewrite the text below for new customers. They are smart but new to this topic.
+
+Keep every fact and number. Replace jargon with everyday words, and explain a term in a few words when it has to stay. Use short sentences and the active voice. Stay under 150 words.
+
+After the rewrite, list anything you removed or changed in meaning, so I can check it.
+
+Text:
+{{text}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-plain-rewrite.html">Fill the blanks<span class="sr-only">: Rewrite anything so a newcomer understands it</span></a><button type="button" class="copy ghost" data-copy="c-plain-rewrite" aria-label="Copy prompt: Rewrite anything so a newcomer understands it"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="writing">
+  <span class="cat">Writing</span>
+  <h3><a href="p-release-notes.html">Write release notes people actually read</a></h3>
+  <p class="lc-sum">Sorts a raw change list by what users notice first, and drops the internal noise.</p>
+  <p class="lc-prev" aria-hidden="true">Write release notes for our app. The readers are shop owners, not engineers.
+
+Use the changes below. Group them under three headings: New, Better, Fixed. Lead each item with what the reader…</p>
+  <pre hidden id="c-release-notes">Write release notes for our app. The readers are shop owners, not engineers.
+
+Use the changes below. Group them under three headings: New, Better, Fixed. Lead each item with what the reader can now do, in one sentence. Skip internal changes the reader would never notice.
+
+End with one line telling readers where to send feedback.
+
+Changes:
+{{changes}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-release-notes.html">Fill the blanks<span class="sr-only">: Write release notes people actually read</span></a><button type="button" class="copy ghost" data-copy="c-release-notes" aria-label="Copy prompt: Write release notes people actually read"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li></ul>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="index.html"><img src="mark.svg" width="24" height="24" alt="">Promptyard</a>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html">Home</a><a href="library.html" aria-current=page>Library</a><a href="pricing.html">Pricing</a><a href="join.html">Start Pro</a></nav>
+    </div>
+    <div class="foot-small">
+      <p>Promptyard is a fictional product made for a design portfolio. Prompts and code are examples.</p>
+      <p>Fonts: Geist, Instrument Serif and IBM Plex Mono, SIL Open Font License.</p>
+    </div>
+  </div>
+</footer>
+<p id="copy-live" class="sr-only" aria-live="polite"></p>
+</body>
+</html>

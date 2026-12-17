@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Your crate | Spindle &amp; Sleeve</title>
+  <meta name="description" content="The records in your crate, and a demo checkout.">
+  <meta name="theme-color" content="#0c0b0b">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/rubik-mono-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/intertight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="spindle"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="30" height="30" alt=""><span>Spindle<br>&amp; Sleeve</span></a>
+    <nav class="nav" aria-label="Main"><a href="shop.html">Shop</a><a href="sell.html">Sell</a><a href="nights.html">Listening nights</a><a href="grading.html">Grading</a></nav>
+    <div class="bar-end">
+      <a class="crate-link" href="crate.html"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7h14l-1.4 9.2a1.5 1.5 0 0 1-1.5 1.3H5.9a1.5 1.5 0 0 1-1.5-1.3L3 7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 7V5.5a3.5 3.5 0 0 1 7 0V7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="crate-word">Crate</span><span class="crate-count" data-crate-count>0</span><span class="sr-only"> records</span></a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main"><a href="shop.html">Shop</a><a href="sell.html">Sell</a><a href="nights.html">Listening nights</a><a href="grading.html">Grading</a><a href="crate.html">Crate</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-head small">
+  <div class="wrap"><p class="tag">Your crate</p><h1>Ready to <span class="outline">take home</span></h1></div>
+</section>
+<section class="sec crate-sec" aria-label="Crate and checkout">
+  <div class="wrap crate-grid">
+    <div>
+      <ul class="crate-list" data-crate-list></ul>
+      <div class="crate-empty" data-crate-empty hidden><p>Your crate is empty. The racks are not.</p><a class="button" href="shop.html">Start digging</a></div>
+    </div>
+    <div class="form-card checkout" data-checkout>
+      <h2>Checkout</h2>
+      <dl class="sum"><div><dt>Records</dt><dd data-sub>$0</dd></div><div><dt>Delivery</dt><dd data-ship>Free</dd></div><div class="total"><dt>Total</dt><dd data-total>$0</dd></div></dl>
+      <form data-order novalidate>
+        <p class="demo-note">This is a demo checkout. Nothing is charged and nothing is sent.</p>
+        <fieldset class="field"><legend>Delivery</legend><div class="radios">
+          <label><input type="radio" name="ship" value="0" checked> Pick up in the shop, free</label>
+          <label><input type="radio" name="ship" value="6"> Post, $6 (free over $80)</label>
+        </div></fieldset>
+        <div class="field"><label for="o-name">Name</label><input id="o-name" name="name" autocomplete="name" required aria-describedby="o-name-err"><p class="err" id="o-name-err" hidden></p></div>
+        <div class="field"><label for="o-email">Email</label><input id="o-email" name="email" type="email" autocomplete="email" required aria-describedby="o-email-err"><p class="err" id="o-email-err" hidden></p></div>
+        <button type="submit" class="button">Place my order</button>
+      </form>
+      <div class="done" data-done hidden tabindex="-1"><h3>Order <span data-order-no></span> placed, in the demo</h3><p>Nothing was charged. In the real shop, your records would be bagged and waiting by the till.</p><a class="button" href="shop.html">Keep digging</a></div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="catalog">{"night-bus-theory": {"a": "Halcyon Static", "t": "Night Bus Theory", "p": 34, "c": "c01", "g": "New"}, "overpass-hymns": {"a": "Pale Arcade", "t": "Overpass Hymns", "p": 29, "c": "c02", "g": "NM"}, "slow-burn-society": {"a": "The Velvet Ledger", "t": "Slow Burn Society", "p": 46, "c": "c03", "g": "VG+"}, "breathing-room": {"a": "Coral Index", "t": "Breathing Room", "p": 31, "c": "c04", "g": "New"}, "long-light": {"a": "Saltmarsh", "t": "Long Light", "p": 27, "c": "c05", "g": "NM"}, "dry-country": {"a": "June Harrow & the Low Fires", "t": "Dry Country", "p": 24, "c": "c06", "g": "VG+"}, "shallows": {"a": "Tidewatcher", "t": "Shallows", "p": 30, "c": "c07", "g": "New"}, "coastline-lover": {"a": "Cass Delarue", "t": "Coastline Lover", "p": 38, "c": "c08", "g": "VG"}, "palms-in-winter": {"a": "Lowkey Atlas", "t": "Palms in Winter", "p": 28, "c": "c09", "g": "NM"}, "after-hours-at-the-lumen": {"a": "The Ferro Quartet", "t": "After Hours at the Lumen", "p": 42, "c": "c10", "g": "VG+"}, "pressed-flowers": {"a": "Wren Halloway", "t": "Pressed Flowers", "p": 26, "c": "c11", "g": "New"}, "golden-room": {"a": "Odessa Fray", "t": "Golden Room", "p": 33, "c": "c12", "g": "New"}, "public-works": {"a": "Concrete Choir", "t": "Public Works", "p": 25, "c": "c13", "g": "VG+"}, "grid-lock": {"a": "Block Letters", "t": "Grid Lock", "p": 30, "c": "c14", "g": "New"}, "pinewater": {"a": "Northern Static", "t": "Pinewater", "p": 22, "c": "c15", "g": "VG"}, "soft-weather": {"a": "The Lantern Years", "t": "Soft Weather", "p": 23, "c": "c16", "g": "VG+"}, "pour": {"a": "Kaleido Trio", "t": "Pour", "p": 39, "c": "c17", "g": "NM"}, "molten": {"a": "Brass Mirage", "t": "Molten", "p": 35, "c": "c18", "g": "New"}, "waxing": {"a": "Lune Departure", "t": "Waxing", "p": 32, "c": "c19", "g": "New"}, "lane-six": {"a": "Chlorine Kids", "t": "Lane Six", "p": 21, "c": "c20", "g": "VG"}, "breath-hold": {"a": "Deep End Society", "t": "Breath Hold", "p": 28, "c": "c21", "g": "NM"}, "liquid-metal-dreams": {"a": "Mercury Bloom", "t": "Liquid Metal Dreams", "p": 36, "c": "c22", "g": "New"}, "streetlight-psalms": {"a": "Night Shift Radio", "t": "Streetlight Psalms", "p": 26, "c": "c23", "g": "VG+"}, "long-exposure": {"a": "Exit 49", "t": "Long Exposure", "p": 25, "c": "c24", "g": "NM"}}</script>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="index.html"><img src="mark.svg" width="26" height="26" alt=""><span>Spindle &amp; Sleeve</span></a>
+      <nav class="foot-links" aria-label="Footer"><a href="shop.html">Shop</a><a href="sell.html">Sell</a><a href="nights.html">Listening nights</a><a href="grading.html">Grading</a><a href="credits.html">Photo credits</a></nav>
+    </div>
+    <div class="foot-small">
+      <p>Spindle &amp; Sleeve is a fictional record shop made for a design portfolio. Artists, records, prices and events are invented, and nothing is sold.</p>
+      <p>Photos from Unsplash. Fonts: Rubik Mono One, Inter Tight and IBM Plex Mono, SIL Open Font License.</p>
+    </div>
+  </div>
+</footer>
+<p id="live" class="sr-only" aria-live="polite"></p>
+</body>
+</html>

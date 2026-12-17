@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rewrite anything so a newcomer understands it | Promptyard</title>
+  <meta name="description" content="Keeps every fact, cuts the jargon, and lists anything it had to change.">
+  <meta name="theme-color" content="#f3f1eb">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="promptyard"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Promptyard</a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="library.html" aria-current=page>Library</a><a href="pricing.html">Pricing</a></nav>
+    <div class="bar-end">
+      <a class="button small" href="library.html">Browse prompts</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main"><a href="index.html">Home</a><a href="library.html" aria-current=page>Library</a><a href="pricing.html">Pricing</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="detail-head">
+  <div class="wrap">
+    <a class="text-link small back" href="library.html">← All prompts</a>
+    <span class="cat">Writing</span>
+    <h1>Rewrite anything so a newcomer understands it</h1>
+    <p class="lede">Keeps every fact, cuts the jargon, and lists anything it had to change.</p>
+  </div>
+</section>
+<section class="detail-body" aria-label="Prompt">
+  <div class="wrap detail">
+    <aside class="side" aria-labelledby="blanks-title">
+      <h2 id="blanks-title">Fill the blanks</h2>
+      <p class="side-hint">The prompt and the code update as you type. Leave a blank empty to keep its placeholder.</p>
+      <div class="field"><label for="f-reader">Reader</label><input id="f-reader" data-var="reader" value="new customers" autocomplete="off"></div><div class="field"><label for="f-words">Word limit</label><input id="f-words" data-var="words" value="150" autocomplete="off"></div><div class="field"><label for="f-text">Text to rewrite</label><textarea id="f-text" data-var="text" rows="6" placeholder="Paste here, or leave it and paste into your chat"></textarea></div>
+    </aside>
+    <div class="detail-main">
+      <article class="pcard light" aria-labelledby="ptitle">
+        <div class="pcard-top"><h2 id="ptitle">The prompt</h2><span class="meta">About 67 words</span><button type="button" class="copy" data-copy="ptext"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy prompt</span></button></div>
+        <pre class="ptext" id="ptext">Rewrite the text below for <mark class="v" data-v="reader">new customers</mark>. They are smart but new to this topic.
+
+Keep every fact and number. Replace jargon with everyday words, and explain a term in a few words when it has to stay. Use short sentences and the active voice. Stay under <mark class="v" data-v="words">150</mark> words.
+
+After the rewrite, list anything you removed or changed in meaning, so I can check it.
+
+Text:
+<mark class="v empty" data-v="text">{{text}}</mark></pre>
+      </article>
+      <div class="code-card">
+  <div class="code-bar">
+    <div class="tabs" role="tablist" aria-label="Code language">
+      <button type="button" role="tab" id="d-t1" aria-controls="d-py" aria-selected="true">Python</button>
+      <button type="button" role="tab" id="d-t2" aria-controls="d-js" aria-selected="false" tabindex="-1">JavaScript</button>
+    </div>
+    <button type="button" class="copy" data-copy="@tab"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy code</span></button>
+  </div>
+  <div role="tabpanel" id="d-py" aria-labelledby="d-t1" tabindex="0"><pre class="code"><span class="k">import</span> os, requests
+
+API_URL = os.environ[<span class="s">"CHAT_API_URL"</span>]  <span class="c"># any chat API that takes messages</span>
+API_KEY = os.environ[<span class="s">"CHAT_API_KEY"</span>]
+MODEL = os.environ[<span class="s">"CHAT_MODEL"</span>]
+
+prompt = <span class="s">"""Rewrite the text below for <mark class="v" data-v="reader">new customers</mark>. They are smart but new to this topic.
+
+Keep every fact and number. Replace jargon with everyday words, and explain a term in a few words when it has to stay. Use short sentences and the active voice. Stay under <mark class="v" data-v="words">150</mark> words.
+
+After the rewrite, list anything you removed or changed in meaning, so I can check it.
+
+Text:
+<mark class="v empty" data-v="text">{{text}}</mark>"""</span>
+
+reply = requests.post(
+    API_URL,
+    headers={<span class="s">"Authorization"</span>: <span class="s">f"Bearer {API_KEY}"</span>},
+    json={<span class="s">"model"</span>: MODEL, <span class="s">"messages"</span>: [{<span class="s">"role"</span>: <span class="s">"user"</span>, <span class="s">"content"</span>: prompt}]},
+    timeout=<span class="n">60</span>,
+)
+<span class="k">print</span>(reply.json())</pre></div>
+  <div role="tabpanel" id="d-js" aria-labelledby="d-t2" tabindex="0" hidden><pre class="code"><span class="k">const</span> { CHAT_API_URL, CHAT_API_KEY, CHAT_MODEL } = process.env <span class="c">// any chat API that takes messages</span>
+
+<span class="k">const</span> prompt = <span class="s">`Rewrite the text below for <mark class="v" data-v="reader">new customers</mark>. They are smart but new to this topic.
+
+Keep every fact and number. Replace jargon with everyday words, and explain a term in a few words when it has to stay. Use short sentences and the active voice. Stay under <mark class="v" data-v="words">150</mark> words.
+
+After the rewrite, list anything you removed or changed in meaning, so I can check it.
+
+Text:
+<mark class="v empty" data-v="text">{{text}}</mark>`</span>
+
+<span class="k">const</span> res = <span class="k">await</span> fetch(CHAT_API_URL, {
+  method: <span class="s">"POST"</span>,
+  headers: { <span class="s">"Content-Type"</span>: <span class="s">"application/json"</span>, Authorization: <span class="s">`Bearer ${CHAT_API_KEY}`</span> },
+  body: JSON.stringify({ model: CHAT_MODEL, messages: [{ role: <span class="s">"user"</span>, content: prompt }] }),
+})
+console.log(<span class="k">await</span> res.json())</pre></div>
+</div>
+      <article class="ex-card" aria-labelledby="extitle">
+        <h2 id="extitle">What a good answer looks like</h2>
+        <pre>Your plan renews on the 1st of each month. If you cancel before then, you won't be charged again, and you keep access until the month ends.
+
+Removed: the clause number (4.2).</pre>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="sec white" aria-labelledby="more-title">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="more-title">Prompts that pair well with this one</h2><a class="text-link" href="library.html">See all 12 prompts</a></div>
+    <ul class="grid3"><li class="lcard" data-cat="writing">
+  <span class="cat">Writing</span>
+  <h3><a href="p-meeting-notes.html">Turn meeting notes into action items</a></h3>
+  <p class="lc-sum">Pulls every task, owner and due date out of messy notes, and flags decisions nobody owns.</p>
+  <p class="lc-prev" aria-hidden="true">You are helping the support team after a meeting. Read the notes below and list every action item.
+
+For each item, give the task in one plain sentence, the owner&#x27;s name if the notes say it,…</p>
+  <pre hidden id="c-meeting-notes">You are helping the support team after a meeting. Read the notes below and list every action item.
+
+For each item, give the task in one plain sentence, the owner's name if the notes say it, and the due date if one was agreed. Leave a field blank rather than guess.
+
+List at most 7 items, most urgent first. After the list, add one line naming any decision that still has no owner.
+
+Notes:
+{{notes}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-meeting-notes.html">Fill the blanks<span class="sr-only">: Turn meeting notes into action items</span></a><button type="button" class="copy ghost" data-copy="c-meeting-notes" aria-label="Copy prompt: Turn meeting notes into action items"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="writing">
+  <span class="cat">Writing</span>
+  <h3><a href="p-release-notes.html">Write release notes people actually read</a></h3>
+  <p class="lc-sum">Sorts a raw change list by what users notice first, and drops the internal noise.</p>
+  <p class="lc-prev" aria-hidden="true">Write release notes for our app. The readers are shop owners, not engineers.
+
+Use the changes below. Group them under three headings: New, Better, Fixed. Lead each item with what the reader…</p>
+  <pre hidden id="c-release-notes">Write release notes for our app. The readers are shop owners, not engineers.
+
+Use the changes below. Group them under three headings: New, Better, Fixed. Lead each item with what the reader can now do, in one sentence. Skip internal changes the reader would never notice.
+
+End with one line telling readers where to send feedback.
+
+Changes:
+{{changes}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-release-notes.html">Fill the blanks<span class="sr-only">: Write release notes people actually read</span></a><button type="button" class="copy ghost" data-copy="c-release-notes" aria-label="Copy prompt: Write release notes people actually read"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="code">
+  <span class="cat">Code</span>
+  <h3><a href="p-sql-query.html">Write a SQL query from a plain question</a></h3>
+  <p class="lc-sum">Asks before guessing at your columns, then explains each join in one line.</p>
+  <p class="lc-prev" aria-hidden="true">Write one PostgreSQL query that answers this question:
+Which customers ordered more than three times last month?
+
+Use only the tables and columns below. If the question needs a column that…</p>
+  <pre hidden id="c-sql-query">Write one PostgreSQL query that answers this question:
+Which customers ordered more than three times last month?
+
+Use only the tables and columns below. If the question needs a column that is not listed, ask me instead of guessing.
+
+Return the query first, then one short line for each join or filter explaining why it is there.
+
+Tables:
+{{schema}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-sql-query.html">Fill the blanks<span class="sr-only">: Write a SQL query from a plain question</span></a><button type="button" class="copy ghost" data-copy="c-sql-query" aria-label="Copy prompt: Write a SQL query from a plain question"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li></ul>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="index.html"><img src="mark.svg" width="24" height="24" alt="">Promptyard</a>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html">Home</a><a href="library.html" aria-current=page>Library</a><a href="pricing.html">Pricing</a><a href="join.html">Start Pro</a></nav>
+    </div>
+    <div class="foot-small">
+      <p>Promptyard is a fictional product made for a design portfolio. Prompts and code are examples.</p>
+      <p>Fonts: Geist, Instrument Serif and IBM Plex Mono, SIL Open Font License.</p>
+    </div>
+  </div>
+</footer>
+<p id="copy-live" class="sr-only" aria-live="polite"></p>
+</body>
+</html>

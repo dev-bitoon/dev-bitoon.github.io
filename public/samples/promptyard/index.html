@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Promptyard | Tested AI prompts and code, ready to copy</title>
+  <meta name="description" content="A library of tested AI prompts for writing, code, data, support and sales. Fill in the blanks and copy the prompt or the code.">
+  <meta name="theme-color" content="#f3f1eb">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="promptyard"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Promptyard</a>
+    <nav class="nav" aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="library.html">Library</a><a href="pricing.html">Pricing</a></nav>
+    <div class="bar-end">
+      <a class="button small" href="library.html">Browse prompts</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="library.html">Library</a><a href="pricing.html">Pricing</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Copy a prompt that already <em>works</em></h1>
+      <p class="lede">Promptyard is a library of tested prompts for writing, code, data, support and sales. Fill in the blanks, then copy the prompt or the code that runs it.</p>
+      <div class="actions"><a class="button" href="library.html">Browse the library</a><a class="text-link" href="#code">See the code</a></div>
+      <p class="fact">Free to copy. No account needed.</p>
+    </div>
+    <article class="pcard dark" aria-labelledby="hero-title">
+      <div class="pcard-top"><span class="cat">Writing</span><a id="hero-title" href="p-meeting-notes.html">Turn meeting notes into action items</a></div>
+      <div class="blanks">
+        <label>Team<input data-var="team" value="support team" autocomplete="off"></label>
+        <label>Most items<input data-var="max" value="7" inputmode="numeric" autocomplete="off"></label>
+      </div>
+      <pre class="ptext" id="hero-text">You are helping the <mark class="v" data-v="team">support team</mark> after a meeting. Read the notes below and list every action item.
+
+For each item, give the task in one plain sentence, the owner's name if the notes say it, and the due date if one was agreed. Leave a field blank rather than guess.
+
+List at most <mark class="v" data-v="max">7</mark> items, most urgent first. After the list, add one line naming any decision that still has no owner.
+
+Notes:
+<mark class="v empty" data-v="notes">{{notes}}</mark></pre>
+      <div class="pcard-foot"><span class="hint">Type in a blank and the prompt updates</span><button type="button" class="copy" data-copy="hero-text"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy prompt</span></button></div>
+    </article>
+  </div>
+</section>
+
+<section class="sec white" aria-labelledby="pick-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="pick-title">Six jobs you can hand off today</h2>
+      <a class="text-link" href="library.html">See all 12 prompts</a>
+    </div>
+    <ul class="grid3"><li class="lcard" data-cat="code">
+  <span class="cat">Code</span>
+  <h3><a href="p-code-review.html">Review a pull request like a careful senior engineer</a></h3>
+  <p class="lc-sum">Finds bugs and risky changes first, and skips style comments unless they cause a bug.</p>
+  <p class="lc-prev" aria-hidden="true">Review this TypeScript diff as a careful senior engineer. Focus on error handling and security.
+
+List real problems only, most serious first. For each one, quote the line, say what goes…</p>
+  <pre hidden id="c-code-review">Review this TypeScript diff as a careful senior engineer. Focus on error handling and security.
+
+List real problems only, most serious first. For each one, quote the line, say what goes wrong and in which situation, and suggest the smallest fix. Do not comment on style or naming unless it causes a bug.
+
+If you find nothing serious, say so in one line.
+
+Diff:
+{{diff}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-code-review.html">Fill the blanks<span class="sr-only">: Review a pull request like a careful senior engineer</span></a><button type="button" class="copy ghost" data-copy="c-code-review" aria-label="Copy prompt: Review a pull request like a careful senior engineer"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="support">
+  <span class="cat">Support</span>
+  <h3><a href="p-support-reply.html">Answer an upset customer without sounding scripted</a></h3>
+  <p class="lc-sum">Names the real problem, apologises once, and gives one next step within your policy.</p>
+  <p class="lc-prev" aria-hidden="true">Write a reply to the customer message below about our app.
+
+Start by naming their actual problem in their words. Apologise once, plainly. Give one clear next step and say when it will…</p>
+  <pre hidden id="c-support-reply">Write a reply to the customer message below about our app.
+
+Start by naming their actual problem in their words. Apologise once, plainly. Give one clear next step and say when it will happen. Follow this policy and never promise more: Refunds within 30 days of payment.
+
+Keep it under 120 words. Do not use stock phrases like "we value your feedback".
+
+Message:
+{{message}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-support-reply.html">Fill the blanks<span class="sr-only">: Answer an upset customer without sounding scripted</span></a><button type="button" class="copy ghost" data-copy="c-support-reply" aria-label="Copy prompt: Answer an upset customer without sounding scripted"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="data">
+  <span class="cat">Data</span>
+  <h3><a href="p-csv-summary.html">Summarise a spreadsheet in five findings</a></h3>
+  <p class="lc-sum">Reads pasted rows and reports what changed, with the number that proves each point.</p>
+  <p class="lc-prev" aria-hidden="true">Here is data as CSV. Write 5 findings for the leadership team.
+
+Each finding is one sentence with the number that supports it. Put the most surprising finding first. Only use what is in the…</p>
+  <pre hidden id="c-csv-summary">Here is data as CSV. Write 5 findings for the leadership team.
+
+Each finding is one sentence with the number that supports it. Put the most surprising finding first. Only use what is in the data; if a finding needs data that is missing, say what would be needed.
+
+Finish with one question the data raises but cannot answer.
+
+Data:
+{{data}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-csv-summary.html">Fill the blanks<span class="sr-only">: Summarise a spreadsheet in five findings</span></a><button type="button" class="copy ghost" data-copy="c-csv-summary" aria-label="Copy prompt: Summarise a spreadsheet in five findings"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="sales">
+  <span class="cat">Sales</span>
+  <h3><a href="p-call-recap.html">Write the follow-up email after a sales call</a></h3>
+  <p class="lc-sum">Recaps what the buyer said, not what you pitched, and ends on one next step.</p>
+  <p class="lc-prev" aria-hidden="true">Write a follow-up email to Sam after our sales call.
+
+Using the notes below, recap the two or three problems they described, in their words. Do not repeat our pitch. Propose one next step:…</p>
+  <pre hidden id="c-call-recap">Write a follow-up email to Sam after our sales call.
+
+Using the notes below, recap the two or three problems they described, in their words. Do not repeat our pitch. Propose one next step: a 30-minute demo for their operations lead. Offer two specific times.
+
+Keep it under 140 words, friendly and direct. Put the subject line first.
+
+Call notes:
+{{notes}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-call-recap.html">Fill the blanks<span class="sr-only">: Write the follow-up email after a sales call</span></a><button type="button" class="copy ghost" data-copy="c-call-recap" aria-label="Copy prompt: Write the follow-up email after a sales call"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="writing">
+  <span class="cat">Writing</span>
+  <h3><a href="p-plain-rewrite.html">Rewrite anything so a newcomer understands it</a></h3>
+  <p class="lc-sum">Keeps every fact, cuts the jargon, and lists anything it had to change.</p>
+  <p class="lc-prev" aria-hidden="true">Rewrite the text below for new customers. They are smart but new to this topic.
+
+Keep every fact and number. Replace jargon with everyday words, and explain a term in a few words when it…</p>
+  <pre hidden id="c-plain-rewrite">Rewrite the text below for new customers. They are smart but new to this topic.
+
+Keep every fact and number. Replace jargon with everyday words, and explain a term in a few words when it has to stay. Use short sentences and the active voice. Stay under 150 words.
+
+After the rewrite, list anything you removed or changed in meaning, so I can check it.
+
+Text:
+{{text}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-plain-rewrite.html">Fill the blanks<span class="sr-only">: Rewrite anything so a newcomer understands it</span></a><button type="button" class="copy ghost" data-copy="c-plain-rewrite" aria-label="Copy prompt: Rewrite anything so a newcomer understands it"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li><li class="lcard" data-cat="code">
+  <span class="cat">Code</span>
+  <h3><a href="p-sql-query.html">Write a SQL query from a plain question</a></h3>
+  <p class="lc-sum">Asks before guessing at your columns, then explains each join in one line.</p>
+  <p class="lc-prev" aria-hidden="true">Write one PostgreSQL query that answers this question:
+Which customers ordered more than three times last month?
+
+Use only the tables and columns below. If the question needs a column that…</p>
+  <pre hidden id="c-sql-query">Write one PostgreSQL query that answers this question:
+Which customers ordered more than three times last month?
+
+Use only the tables and columns below. If the question needs a column that is not listed, ask me instead of guessing.
+
+Return the query first, then one short line for each join or filter explaining why it is there.
+
+Tables:
+{{schema}}</pre>
+  <div class="lc-foot"><a class="text-link small" href="p-sql-query.html">Fill the blanks<span class="sr-only">: Write a SQL query from a plain question</span></a><button type="button" class="copy ghost" data-copy="c-sql-query" aria-label="Copy prompt: Write a SQL query from a plain question"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy</span></button></div>
+</li></ul>
+  </div>
+</section>
+
+<section class="sec dark" id="code" aria-labelledby="code-title">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2 id="code-title">Copy the code, not just the words</h2>
+      <p>Every prompt comes with Python and JavaScript that already hold your filled-in blanks. Paste it, set your API key and run it.</p>
+      <ul class="points">
+        <li><b>Same blanks</b><span>Change the team above and this code changes too.</span></li>
+        <li><b>One request</b><span>A single web request, with no SDK to install.</span></li>
+        <li><b>Any provider</b><span>Set three values: the address, your key and the model.</span></li>
+      </ul>
+    </div>
+    <div class="code-card">
+  <div class="code-bar">
+    <div class="tabs" role="tablist" aria-label="Code language">
+      <button type="button" role="tab" id="home-t1" aria-controls="home-py" aria-selected="true">Python</button>
+      <button type="button" role="tab" id="home-t2" aria-controls="home-js" aria-selected="false" tabindex="-1">JavaScript</button>
+    </div>
+    <button type="button" class="copy" data-copy="@tab"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lbl">Copy code</span></button>
+  </div>
+  <div role="tabpanel" id="home-py" aria-labelledby="home-t1" tabindex="0"><pre class="code"><span class="k">import</span> os, requests
+
+API_URL = os.environ[<span class="s">"CHAT_API_URL"</span>]  <span class="c"># any chat API that takes messages</span>
+API_KEY = os.environ[<span class="s">"CHAT_API_KEY"</span>]
+MODEL = os.environ[<span class="s">"CHAT_MODEL"</span>]
+
+prompt = <span class="s">"""You are helping the <mark class="v" data-v="team">support team</mark> after a meeting. Read the notes below and list every action item.
+
+For each item, give the task in one plain sentence, the owner's name if the notes say it, and the due date if one was agreed. Leave a field blank rather than guess.
+
+List at most <mark class="v" data-v="max">7</mark> items, most urgent first. After the list, add one line naming any decision that still has no owner.
+
+Notes:
+<mark class="v empty" data-v="notes">{{notes}}</mark>"""</span>
+
+reply = requests.post(
+    API_URL,
+    headers={<span class="s">"Authorization"</span>: <span class="s">f"Bearer {API_KEY}"</span>},
+    json={<span class="s">"model"</span>: MODEL, <span class="s">"messages"</span>: [{<span class="s">"role"</span>: <span class="s">"user"</span>, <span class="s">"content"</span>: prompt}]},
+    timeout=<span class="n">60</span>,
+)
+<span class="k">print</span>(reply.json())</pre></div>
+  <div role="tabpanel" id="home-js" aria-labelledby="home-t2" tabindex="0" hidden><pre class="code"><span class="k">const</span> { CHAT_API_URL, CHAT_API_KEY, CHAT_MODEL } = process.env <span class="c">// any chat API that takes messages</span>
+
+<span class="k">const</span> prompt = <span class="s">`You are helping the <mark class="v" data-v="team">support team</mark> after a meeting. Read the notes below and list every action item.
+
+For each item, give the task in one plain sentence, the owner's name if the notes say it, and the due date if one was agreed. Leave a field blank rather than guess.
+
+List at most <mark class="v" data-v="max">7</mark> items, most urgent first. After the list, add one line naming any decision that still has no owner.
+
+Notes:
+<mark class="v empty" data-v="notes">{{notes}}</mark>`</span>
+
+<span class="k">const</span> res = <span class="k">await</span> fetch(CHAT_API_URL, {
+  method: <span class="s">"POST"</span>,
+  headers: { <span class="s">"Content-Type"</span>: <span class="s">"application/json"</span>, Authorization: <span class="s">`Bearer ${CHAT_API_KEY}`</span> },
+  body: JSON.stringify({ model: CHAT_MODEL, messages: [{ role: <span class="s">"user"</span>, content: prompt }] }),
+})
+console.log(<span class="k">await</span> res.json())</pre></div>
+</div>
+  </div>
+</section>
+
+<section class="sec band" aria-labelledby="test-title">
+  <div class="wrap">
+    <h2 id="test-title">Nothing is listed until it passes twenty tests</h2>
+    <ol class="steps3">
+      <li><span class="num">01</span><h3>Run on twenty real inputs</h3><p>Each prompt runs on twenty messy, real-world examples, not the one that makes it look good.</p></li>
+      <li><span class="num">02</span><h3>Scored by two editors</h3><p>Two people check every answer. A prompt that fails three times goes back to be rewritten.</p></li>
+      <li><span class="num">03</span><h3>Tested again after updates</h3><p>When a major model update ships, every prompt runs again before it stays listed.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+  <div class="faq-side"><h2><span id="faq-title">Questions before you copy</span></h2><p>Short answers. The library itself is the long one.</p></div>
+  <div class="faq-list"><details open><summary>Do I need an account to copy prompts?<span class="plus" aria-hidden="true"></span></summary><p>No. Every prompt and its code is free to copy. An account only matters if you want to save prompts or share folders with a team.</p></details><details><summary>Which AI models do the prompts work with?<span class="plus" aria-hidden="true"></span></summary><p>They are plain text, so they work in any chat model. The code sends the prompt to whichever chat API you point it at.</p></details><details><summary>What are the blanks?<span class="plus" aria-hidden="true"></span></summary><p>The parts that change each time, like a team name or a word limit. Type into them and the prompt and code update before you copy.</p></details><details><summary>Can I use the prompts at work?<span class="plus" aria-hidden="true"></span></summary><p>Yes, including inside paid products. You do not need to credit Promptyard.</p></details><details><summary>What does Pro add?<span class="plus" aria-hidden="true"></span></summary><p>Saved prompts, your own private prompts and folders, and blanks remembered between visits. It costs $6 a month.</p></details></div>
+</div>
+</section>
+
+<section class="close dark">
+  <div class="wrap close-in">
+    <h2>Your next prompt is already written</h2>
+    <p>Twelve tested prompts, free to copy, each with the code to run it.</p>
+    <a class="button" href="library.html">Browse the library</a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="index.html"><img src="mark.svg" width="24" height="24" alt="">Promptyard</a>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html" aria-current=page>Home</a><a href="library.html">Library</a><a href="pricing.html">Pricing</a><a href="join.html">Start Pro</a></nav>
+    </div>
+    <div class="foot-small">
+      <p>Promptyard is a fictional product made for a design portfolio. Prompts and code are examples.</p>
+      <p>Fonts: Geist, Instrument Serif and IBM Plex Mono, SIL Open Font License.</p>
+    </div>
+  </div>
+</footer>
+<p id="copy-live" class="sr-only" aria-live="polite"></p>
+</body>
+</html>

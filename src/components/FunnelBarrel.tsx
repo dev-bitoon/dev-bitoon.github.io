@@ -60,7 +60,8 @@ export default function FunnelBarrel({ funnels, onOpen }: Props) {
     camera.lookAt(0, 0.5, 0)
 
     // ---- barrel geometry: wide, fat, short drum ----
-    const COLS = 16
+    // one ring holds each site exactly once, so no ring ever shows a card twice
+    const COLS = funnels.length >= 12 && funnels.length <= 20 ? funnels.length : 16
     const ROWS = Math.max(6, Math.ceil(funnels.length / COLS))
     const RAD = 11
     const anglePer = (Math.PI * 2) / COLS
@@ -155,23 +156,41 @@ export default function FunnelBarrel({ funnels, onOpen }: Props) {
     const cards: THREE.Mesh[] = []
     const SLOTS = ROWS * COLS
     const N = funnels.length
-    const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a)
-    let stride = Math.max(1, Math.round(N / 3))
-    while (N > 1 && gcd(stride, N) !== 1) stride++
     const order: number[] = []
-    const at = (r: number, c: number) => order[r * COLS + ((c + COLS) % COLS)]
+    // Repeats fill the drum, so keep copies of a site apart: each row holds every site
+    // once, and rows take turns at shifts of 0, 1/3 and 2/3 of a ring, so the ~3 rows
+    // on screen at once never line a site up above itself, also across the vertical
+    // wrap (ROWS is a multiple of 3). Spots past N get the site farthest from its copies.
+    const third = Math.max(1, Math.round(N / 3))
+    const mod = (a: number, m: number) => ((a % m) + m) % m
+    const gap = (r1: number, c1: number, r2: number, c2: number) => {
+      const dc = Math.abs(mod(c1 + (r1 % 2) * 0.5 - c2 - (r2 % 2) * 0.5 + COLS / 2, COLS) - COLS / 2)
+      const dr = Math.abs(mod(r1 - r2 + ROWS / 2, ROWS) - ROWS / 2) * 1.4 // a row is ~1.4 cards tall
+      return Math.hypot(dc, dr)
+    }
+    const extras: [number, number, number][] = []
     for (let k = 0; k < SLOTS; k++) {
-      if (k < N) {
-        order.push(k)
-        continue
-      }
       const r = Math.floor(k / COLS)
       const c = k % COLS
-      // never put a site beside itself: left, ring-wrap right, or the row below (brick offset)
-      const near = [c > 0 ? at(r, c - 1) : -1, c === COLS - 1 ? at(r, 0) : -1]
-      if (r > 0) near.push(at(r - 1, c - 1), at(r - 1, c), at(r - 1, c + 1))
-      let pick = (k * stride) % N
-      for (let i = 0; i < N && near.includes(pick); i++) pick = (pick + 1) % N
+      if (c < N) {
+        order.push(mod(c + (r % 3) * third, N))
+        continue
+      }
+      let pick = 0
+      let best = -1
+      for (let s = 0; s < N; s++) {
+        let d = Infinity
+        for (let dr = -2; dr <= 2; dr++) {
+          const r2 = mod(r + dr, ROWS)
+          if (N <= COLS) d = Math.min(d, gap(r, c, r2, mod(s - (r2 % 3) * third, N)))
+        }
+        for (const [r2, c2, s2] of extras) if (s2 === s) d = Math.min(d, gap(r, c, r2, c2))
+        if (d > best) {
+          best = d
+          pick = s
+        }
+      }
+      extras.push([r, c, pick])
       order.push(pick)
     }
 

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Start Pro | Promptyard</title>
+  <meta name="description" content="Create a Promptyard Pro account to save prompts and remember your blanks. A demo page: nothing is sent.">
+  <meta name="theme-color" content="#f3f1eb">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="promptyard"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Promptyard</a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="library.html">Library</a><a href="pricing.html">Pricing</a></nav>
+    <div class="bar-end">
+      <a class="button small" href="library.html">Browse prompts</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main"><a href="index.html">Home</a><a href="library.html">Library</a><a href="pricing.html">Pricing</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="join-sec">
+  <div class="wrap join">
+    <div class="join-copy">
+      <h1>Save the prompts you use <em>every week</em></h1>
+      <p class="lede">Pro is $6 a month. Cancel any time from your account page.</p>
+      <ul class="ticks big">
+        <li>A Save button on every prompt</li>
+        <li>Your blanks, remembered the next time</li>
+        <li>Private prompts, in your own folders</li>
+      </ul>
+    </div>
+    <div class="form-card">
+      <form data-join novalidate>
+        <h2>Create your account</h2>
+        <p class="demo-note">This is a demo page. Nothing is sent and no account is made.</p>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err"><p class="err" id="f-email-err" hidden></p></div>
+        <fieldset class="field"><legend>Plan</legend>
+          <div class="plan-pick">
+            <label><input type="radio" name="plan" value="pro" checked> Pro, $6 a month</label>
+            <label><input type="radio" name="plan" value="team"> Team trial, 14 days free</label>
+          </div>
+        </fieldset>
+        <button class="button" type="submit">Create my account</button>
+      </form>
+      <div class="done" data-done hidden tabindex="-1">
+        <h2>You're in, in the demo</h2>
+        <p>Nothing was sent and no account was made. In the real product, <b data-done-plan>Pro</b> would now be ready, with a Save button on every prompt.</p>
+        <a class="button" href="library.html">Open the library</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="index.html"><img src="mark.svg" width="24" height="24" alt="">Promptyard</a>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html">Home</a><a href="library.html">Library</a><a href="pricing.html">Pricing</a><a href="join.html">Start Pro</a></nav>
+    </div>
+    <div class="foot-small">
+      <p>Promptyard is a fictional product made for a design portfolio. Prompts and code are examples.</p>
+      <p>Fonts: Geist, Instrument Serif and IBM Plex Mono, SIL Open Font License.</p>
+    </div>
+  </div>
+</footer>
+<p id="copy-live" class="sr-only" aria-live="polite"></p>
+</body>
+</html>

@@ -97,14 +97,28 @@ export const featuredSites: Funnel[] = [
   },
   {
     file: 'ostrand/index.html',
-    label: 'Ostrand — Outdoor Furniture Shop',
+    label: 'Ostrand — Home Furniture Shop',
     tag: 'Website',
     desc: 'A 17-page furniture shop with a spinning 3D chair: filter 13 pieces, add them to a cart and try the demo checkout.',
     dir: 'samples',
   },
+  {
+    file: 'promptyard/index.html',
+    label: 'Promptyard — AI Prompt Library (SaaS)',
+    tag: 'Website',
+    desc: 'A 16-page SaaS site: search 12 tested prompts, fill in their blanks and copy the prompt or its Python and JavaScript code.',
+    dir: 'samples',
+  },
+  {
+    file: 'spindle/index.html',
+    label: 'Spindle & Sleeve — Vinyl Record Store',
+    tag: 'Website',
+    desc: 'A 31-page record shop: spin the cover wheel, filter graded records, play generated previews on a turntable and try the demo crate checkout.',
+    dir: 'samples',
+  },
 ]
 
-export const websiteFunnel = [...featuredSites, ...['01', '02', '03', '04', '05', '06'].map(site)]
+export const websiteFunnel = [...featuredSites, ...['01', '02', '03', '04'].map(site)]
 
 /**
  * Tag -> color map. Brand-external colors that identify the page type, passed
