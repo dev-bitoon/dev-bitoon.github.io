@@ -159,7 +159,21 @@ export default function FunnelBarrel({ funnels, onOpen }: Props) {
     let stride = Math.max(1, Math.round(N / 3))
     while (N > 1 && gcd(stride, N) !== 1) stride++
     const order: number[] = []
-    for (let k = 0; k < SLOTS; k++) order.push(k < N ? k : (k * stride) % N)
+    const at = (r: number, c: number) => order[r * COLS + ((c + COLS) % COLS)]
+    for (let k = 0; k < SLOTS; k++) {
+      if (k < N) {
+        order.push(k)
+        continue
+      }
+      const r = Math.floor(k / COLS)
+      const c = k % COLS
+      // never put a site beside itself: left, ring-wrap right, or the row below (brick offset)
+      const near = [c > 0 ? at(r, c - 1) : -1, c === COLS - 1 ? at(r, 0) : -1]
+      if (r > 0) near.push(at(r - 1, c - 1), at(r - 1, c), at(r - 1, c + 1))
+      let pick = (k * stride) % N
+      for (let i = 0; i < N && near.includes(pick); i++) pick = (pick + 1) % N
+      order.push(pick)
+    }
 
     let counter = 0
     for (let r = 0; r < ROWS; r++) {
