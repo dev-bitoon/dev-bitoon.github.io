@@ -7,6 +7,7 @@
     norvane: '.progress h2, .progress h2 + p, .slider, .white h2, .start, .sum, .ice h2, .clock, .split p, .room h2, .room li, .asks img, .answers details, .book-copy, #booking',
     velmora: '.block h2, .filters, .showroom > *, #collection .note, .columns article, .spot .wrap, #faq details, #visit p, #visit form, footer',
     halfpast: '.band h2, .why > img, .why .text, .train-head .text, .train li, .hour li, .hour-end, .asks fieldset, .result, .floor h2, .floor li, .prices li, .prices-end, .asked > div, .visit > img, .visit-copy > h2, .visit-copy > form',
+    tarnhald: '.making h2, .making .lede, .steps li, .stages-art, .heat h2, .heat-head p, .heat-art, .heats li, .shapes-head > *, .tile, .build h2, .preview-col, #order fieldset, .fields, .care h2, .care-list li, .care-art, .asked-head, .answers details',
     heritage: 'main section:not(.hero) h2, main .grid > article, #festivals a.group, #towns-heading + ul, [aria-labelledby="about-heading"] h2 + *, footer .grid > *'
   }
   const selector = selectors[site]

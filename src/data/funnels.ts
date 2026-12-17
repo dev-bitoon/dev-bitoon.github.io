@@ -81,6 +81,13 @@ export const featuredSites: Funnel[] = [
     desc: 'Drag through a six-month straightening plan, price it and book a free scan.',
     dir: 'samples',
   },
+  {
+    file: 'tarnhald/index.html',
+    label: 'Tarnhald — Hand-Forged Knives',
+    tag: 'Website',
+    desc: 'Pick a blade shape, steel and handle, see the knife and its price change, then request a drawing.',
+    dir: 'samples',
+  },
 ]
 
 export const websiteFunnel = [...featuredSites, ...['01', '02', '03', '04', '05', '06'].map(site)]
