@@ -12,6 +12,7 @@
     promptyard: 'main .sec h2, .close h2, .close p, .close .button, .lcard, .split .code-card, .points > li, .steps3 > li, .faq-list > details, .faq-side p, .plans > li, .detail-main > *',
     spindle: 'main .sec h2, .sec-head .text-link, .stagger > li, .rack.four > li, .stat-row > li, .grade-row > li, .ev-row > li, .ev-list > li, .steps4 > li, .guide > li, .man-side, .sell-pic, .tracks > li, .est, .est-out, .mini-steps > li, .form-card',
     ostrand: 'main section:not(.hero):not(.page-head):not(.product) h2, .grid > li, .cat-list > li, .band-copy > p, .band-copy > a, .mat-cards > li, .facts > li, .wall > div, .statement-pic, .big-grey, .statement .button, .faq-list > details, .faq-side p, .close-copy > p, .close-copy > .button, .story-pic, .story-copy > p, .story-copy > a, .steps > li, .process-pic, .wide-photo img',
+    mossgate: 'main .sec h2, .sec-head > p, .sec-head .text-link, .story-copy p, .cards-home > li, .grid-cats > li, .others > li, .visit-strip, .steps > li, .faq-side p, .close-copy > p, .close-copy > .button',
     heritage: 'main section:not(.hero) h2, main .grid > article, #festivals a.group, #towns-heading + ul, [aria-labelledby="about-heading"] h2 + *, footer .grid > *'
   }
   const selector = selectors[site]

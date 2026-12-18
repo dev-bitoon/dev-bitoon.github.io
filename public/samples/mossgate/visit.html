@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Book a visit | Mossgate Cat House</title>
+  <meta name="description" content="Book a free 45-minute visit with one of our cats. Pick a cat and a time, and we will have them ready in the sitting room.">
+  <meta name="theme-color" content="#FBF3E4">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script defer src="../scroll-reveal.js" data-site="mossgate"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="34" height="34" alt=""><span>Mossgate<br>Cat House</span></a>
+    <nav class="nav" aria-label="Main"><a href="cats.html">The cats</a><a href="index.html#week">The first week</a><a href="index.html#how">How it works</a><a href="index.html#faq">Questions</a></nav>
+    <div class="bar-end">
+      <details class="menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="cats.html">The cats</a><a href="index.html#week">The first week</a><a href="index.html#how">How it works</a><a href="index.html#faq">Questions</a><a href="visit.html">Book a visit</a></nav></details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="visit">
+  <div class="wrap">
+    <div class="visit-copy">
+      <h1>Book 45 minutes with a cat</h1>
+      <p class="lede">Pick a cat and a time. We’ll have them settled in the sitting room before you arrive.</p>
+    </div>
+      <dl class="dl visit-facts">
+        <div><dt>Where</dt><dd>Mossgate Lane, Wrenmouth</dd></div>
+        <div><dt>Cost</dt><dd>The visit is free. The fee is only paid if you adopt.</dd></div>
+        <div><dt>Bring</dt><dd>Anyone who’ll live with the cat, and your landlord’s OK if you rent.</dd></div>
+      </dl>
+    <div class="form-card">
+      <form id="visit-form" novalidate>
+        <div class="field"><label for="cat">Which cat?</label>
+          <select id="cat" name="cat" aria-describedby="e-cat"><option value="">Choose a cat</option><option value="pip">Pip, 2 years</option><option value="soot">Soot, 4 years</option><option value="bramble">Bramble, 6 years</option><option value="juniper">Juniper, 3 years</option><option value="pewter">Pewter, 5 years</option><option value="clover">Clover, 1 year</option><option value="button">Button, 7 years</option><option value="nan">Nan, 13 years</option><option value="fig">Fig, 4 months</option><option value="sable">Sable, 8 years</option><option value="moth">Moth, 2 years</option><option value="toast">Toast, 9 years</option><option value="suggest">Not sure yet, suggest two</option></select>
+          <p class="err" id="e-cat"></p></div>
+        <div class="field"><fieldset><legend>When?</legend><div class="chips"><label class="chip"><input type="radio" name="slot" value="Thursday, 10:00" aria-describedby="e-slot"><span>Thursday, 10:00</span></label><label class="chip"><input type="radio" name="slot" value="Friday, 14:00" aria-describedby="e-slot"><span>Friday, 14:00</span></label><label class="chip"><input type="radio" name="slot" value="Saturday, 10:00" aria-describedby="e-slot"><span>Saturday, 10:00</span></label><label class="chip"><input type="radio" name="slot" value="Saturday, 14:00" aria-describedby="e-slot"><span>Saturday, 14:00</span></label><label class="chip"><input type="radio" name="slot" value="Sunday, 11:00" aria-describedby="e-slot"><span>Sunday, 11:00</span></label></div></fieldset><p class="err" id="e-slot"></p></div>
+        <div class="field"><label for="person">Your name</label><input id="person" name="person" autocomplete="name" aria-describedby="e-person"><p class="err" id="e-person"></p></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+        <div class="field"><label for="notes">Anything we should know? (optional)</label><textarea id="notes" name="notes" rows="3"></textarea></div>
+        <button class="button" type="submit">Request my visit <span class="arr" aria-hidden="true">→</span></button>
+        <p class="demo-note">This is a demo form. Nothing is sent or stored.</p>
+      </form>
+      <div class="done" hidden>
+        <img src="mascot-sit.svg" width="160" height="192" alt="">
+        <h2 tabindex="-1">Visit requested</h2>
+        <p>You asked to meet <b class="who"></b> on <b class="when"></b>. This is a demo, so nothing was sent. A real shelter would email you within a day to confirm.</p>
+        <a class="text-link" href="cats.html">Meet the other cats <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt=""><span>Mossgate Cat House</span></a>
+      <nav class="foot-links" aria-label="Footer"><a href="cats.html">The cats</a><a href="visit.html">Book a visit</a><a href="index.html#faq">Questions</a><a href="credits.html">Photo credits</a></nav>
+    </div>
+    <div class="foot-small">
+      <p>Mossgate Cat House is a fictional cat rescue made for a design portfolio. The cats, prices and the town of Wrenmouth are invented, and no form sends anything.</p>
+      <p>Photos from Unsplash, credited on the credits page. Fonts: Fredoka and Nunito, SIL Open Font License. Cat drawings made for this site.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
