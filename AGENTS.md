@@ -44,6 +44,15 @@ These principles come from studying the [reference gallery](https://portfolio.br
 - For project cards with moving previews, animate the preview inside the card on hover or keyboard focus. Keep the card and its controls stationary. Make all actions available on touch screens without hover.
 - Preserve native scrolling. Keep animations lightweight and avoid effects that interfere with reading or tapping. Show content immediately without motion when prefers-reduced-motion is enabled or JavaScript is unavailable.
 
+## Building from a reference
+
+- Study the reference's palette, type, shapes, imagery and section layouts before designing. Build original work in that style.
+- Use a muted version of the reference palette unless the user asks for its original colours.
+- When the reference relies on characters or illustrations, draw original ones in the same style. Never copy them.
+- Check headline text against hero art at wide and short screens as well, such as 1920×1080, 1800×850 and 2560×1440, not only 1440 and 390. Cap headline sizes by the container width so they never wrap onto an extra line and run into the art.
+- Keep the header logo, main button and menu on one row at 390px wide.
+- After each build, record what broke and what worked in the lessons file of the skill used (`motion-website/references/lessons.md` for websites). Propose a rule here when a lesson applies to every site.
+
 ## Required design skills
 
 - Use JavaScript for new code by default, including JSX for React components. Preserve existing TypeScript files when making focused edits. Do not convert the codebase or add TypeScript unless the user requests it or a technical requirement makes it necessary.
