@@ -17,9 +17,11 @@ Apply these rules when building or updating business websites and landing pages 
 - Place relevant testimonials, numbers, and guarantees near the primary button when genuine, approved material is available. Never invent customer quotes, results, credentials, statistics, or guarantees. For fictional portfolio concepts, do not present invented proof as real.
 - Keep forms short and collect only what is needed for the action. Use button text that explains what happens next, such as “Get my free guide”.
 - Keep loading fast. Use compressed, responsive images and avoid unnecessary scripts. Lazy-load images below the first screen.
+- Check stock photos for real brand names, logos and labels. Crop or paint them out, or choose another photo.
 - Make pages accessible with good contrast, real selectable text, semantic elements, visible keyboard focus, and keyboard-operable controls. Label form fields and explain validation errors clearly.
 - Match the page's message, offer, and visual identity to the ad or source that brought the visitor in when that material is supplied. Each step must clearly confirm what happened and explain the next step.
 - Write plain copy with short sentences and concrete benefits ahead of features.
+- Make the headline a strong message that hooks the viewer.
 
 ## Page structure and visual style
 
@@ -51,7 +53,7 @@ These principles come from studying the [reference gallery](https://portfolio.br
 - When the reference relies on characters or illustrations, draw original ones in the same style. Never copy them.
 - Check headline text against hero art at wide and short screens as well, such as 1920×1080, 1800×850 and 2560×1440, not only 1440 and 390. Cap headline sizes by the container width so they never wrap onto an extra line and run into the art.
 - Keep the header logo, main button and menu on one row at 390px wide.
-- After each build, record what broke and what worked in the lessons file of the skill used (`motion-website/references/lessons.md` for websites). Propose a rule here when a lesson applies to every site.
+- After a build, propose any useful lesson. Only after the user explicitly approves saving it, update the shared vault note `05 Lessons Learned\Website lessons.md` with the site, date, issue and fix. Ask separately before adopting a lesson as a general rule unless that change is already approved.
 
 ## Required design skills
 
@@ -59,7 +61,9 @@ These principles come from studying the [reference gallery](https://portfolio.br
 
 - Use `ponytail` at its default full level for coding tasks. Make the smallest complete change, reuse existing code, avoid unnecessary dependencies and abstractions, and keep replies concise. Apply the proportionate checking rules below.
 - Use Impeccable, Design Taste Frontend, and UI/UX Pro Max for website and interface design work. Their installed skill names are `impeccable`, `design-taste-frontend`, and `ui-ux-pro-max`.
+- Use Color Intelligence (`color-intelligence`) when choosing or reviewing a palette. Give each colour a role and placement, and report contrast only from calculated ratios.
 - Combine their relevant guidance into one coherent design. Read only the references needed for the current task and reuse guidance already read in the session.
+- Use Design Loop only when the user requests it. For small edits, use the focused checks below. For a requested loop, report after one round unless the user has already specified a different review budget. Never imply that a review passed when it did not.
 - The user's brief and these project rules take precedence over conflicting skill defaults. Using these skills does not require running three separate audits or repeating their checking workflows.
 
 ## Keep checking proportionate

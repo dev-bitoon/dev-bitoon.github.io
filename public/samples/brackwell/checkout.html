@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Checkout | Brackwell</title>
+  <meta name="description" content="Check your bag and enter a delivery address. This is a demo shop: nothing is charged or sent.">
+  <meta name="theme-color" content="#F2EDE4">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../scroll-reveal.css">
+  <script defer src="../scroll-reveal.js" data-site="brackwell"></script>
+  <script defer src="site.js"></script>
+</head>
+<body class="checkout">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="mark.svg" width="28" height="28" alt="">Brackwell</a>
+    <nav class="nav" aria-label="Main"><a href="shop.html">Shop</a><a href="index.html#repairs">Repairs</a><a href="index.html#faq">Sizing &amp; care</a></nav>
+    <div class="bar-end">
+      <button class="bag-button" type="button" aria-haspopup="dialog" aria-controls="bag" aria-label="Bag, 0 items"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="bag-label">Bag</span><span class="bag-count" data-bag-count>0</span></button>
+      <details class="menu">
+        <summary aria-label="Menu"><span></span><span></span></summary>
+        <nav class="menu-panel" aria-label="Menu"><a href="shop.html">Shop</a><a href="index.html#repairs">Repairs</a><a href="index.html#faq">Sizing &amp; care</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-head slim" aria-labelledby="co-title">
+  <div class="wrap"><h1 id="co-title">Checkout</h1><p>This is a demo shop. Nothing is charged and nothing is sent.</p></div>
+</section>
+<section class="sec co" aria-label="Order">
+  <div class="wrap co-grid">
+    <form class="co-form" data-checkout novalidate>
+      <h2>Where should we send it?</h2>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error"><p class="error" id="email-error" hidden>Enter an email like name@example.com.</p></div>
+      <div class="field"><label for="person">Full name</label><input id="person" name="person" autocomplete="name" aria-describedby="person-error"><p class="error" id="person-error" hidden>Enter the name for the parcel.</p></div>
+      <div class="field"><label for="street">Street address</label><input id="street" name="street" autocomplete="street-address" aria-describedby="street-error"><p class="error" id="street-error" hidden>Enter a street address.</p></div>
+      <div class="two">
+        <div class="field"><label for="town">Town</label><input id="town" name="town" autocomplete="address-level2" aria-describedby="town-error"><p class="error" id="town-error" hidden>Enter a town.</p></div>
+        <div class="field"><label for="postcode">Postcode</label><input id="postcode" name="postcode" autocomplete="postal-code" aria-describedby="postcode-error"><p class="error" id="postcode-error" hidden>Enter a postcode.</p></div>
+      </div>
+      <button class="button" type="submit">Place demo order <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="small">Placing the order empties your bag. No card is asked for and nothing leaves this browser.</p>
+    </form>
+    <aside class="co-sum" aria-labelledby="sum-title">
+      <h2 id="sum-title">Your bag</h2>
+      <ul class="sum-lines" data-sum-lines></ul>
+      <p class="sum-empty" data-sum-empty hidden>Your bag is empty. <a href="shop.html">See all ten pieces</a>.</p>
+      <dl><div><dt>Subtotal</dt><dd data-sum-subtotal>$0</dd></div><div><dt>Delivery</dt><dd data-sum-delivery>Free</dd></div><div class="total"><dt>Total</dt><dd data-sum-total>$0</dd></div></dl>
+    </aside>
+    <div class="done" data-done hidden tabindex="-1">
+      <h2>Order placed (demo)</h2>
+      <p data-done-text></p>
+      <a class="button" href="shop.html">Back to the shop <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+<dialog id="bag" class="bag" aria-labelledby="bag-title">
+  <div class="bag-head"><h2 id="bag-title">Your bag</h2><button class="bag-close" type="button" data-close aria-label="Close bag">&times;</button></div>
+  <p class="bag-empty" data-bag-empty>Your bag is empty. <a href="shop.html">See all ten pieces</a>.</p>
+  <ul class="bag-lines" data-bag-lines></ul>
+  <div class="bag-foot" data-bag-foot hidden>
+    <dl><div><dt>Subtotal</dt><dd data-bag-subtotal>$0</dd></div><div><dt>Delivery</dt><dd data-bag-delivery>Free</dd></div></dl>
+    <p class="bag-note" data-bag-note></p>
+    <a class="button" href="checkout.html">Go to checkout <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</dialog>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="index.html"><img src="mark.svg" width="24" height="24" alt="">Brackwell</a>
+    <nav aria-label="Footer"><a href="shop.html">Shop</a><a href="index.html#repairs">Repairs</a><a href="index.html#faq">Sizing &amp; care</a><a href="credits.html">Photo credits</a></nav>
+  </div>
+  <div class="wrap foot-small"><p>&copy; 2026 Brackwell Workwear. A portfolio concept: the shop, its workroom and the town of Halbeck are fictional, and nothing here is for sale.</p></div>
+</footer>
+</body>
+</html>

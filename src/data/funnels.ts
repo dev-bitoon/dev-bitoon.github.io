@@ -123,9 +123,16 @@ export const featuredSites: Funnel[] = [
     desc: 'A 16-page cat rescue: scroll through a new cat\'s first week, filter twelve cats by temperament and book a demo visit.',
     dir: 'samples',
   },
+  {
+    file: 'brackwell/index.html',
+    label: 'Brackwell — Workwear Shop',
+    tag: 'Website',
+    desc: 'A 14-page workwear shop: swap jackets in the hero as the page takes on each colour, filter ten pieces and check out with a demo bag.',
+    dir: 'samples',
+  },
 ]
 
-export const websiteFunnel = [...featuredSites, ...['01', '02', '03'].map(site)]
+export const websiteFunnel = [...featuredSites, ...['01', '02'].map(site)]
 
 /**
  * Tag -> color map. Brand-external colors that identify the page type, passed
