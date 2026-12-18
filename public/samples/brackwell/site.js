@@ -107,7 +107,7 @@ const hero = $('.hero')
 if (hero) {
   const data = JSON.parse($('#hero-data').textContent)
   const imgs = $$('.slide-img'), form = $('[data-hero-form]'), sizesBox = $('[data-hero-sizes]')
-  const textEls = $$('.hero-name, .hero-price, .hero-line')
+  const textEls = $$('.hero-name, .hero-price, .hero-line, .hero-word')
   let i = 0, busy = false
   const pad = (n) => String(n).padStart(2, '0')
   const snap = (img, fn) => { img.classList.add('no-t'); fn(); img.offsetWidth; img.classList.remove('no-t') }
@@ -119,6 +119,10 @@ if (hero) {
     $('[data-hero-link]').href = `${d.id}.html`
     $('[data-hero-amount]').textContent = money(d.price)
     $('[data-hero-line]').textContent = d.line
+    const word = $('[data-hero-word]')
+    word.textContent = d.word
+    word.style.setProperty('--wl', d.word.length)
+    $$('[data-pick]', hero).forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.pick) === n)))
     $('[data-hero-n]').textContent = pad(n + 1)
     Object.assign(form.dataset, { id: d.id, name: d.name, colour: d.colour, price: d.price, img: d.img })
     const was = new FormData(form).get('size')
@@ -157,6 +161,7 @@ if (hero) {
   }
 
   $$('[data-step]', hero).forEach((b) => b.addEventListener('click', () => go(Number(b.dataset.step))))
+  $$('[data-pick]', hero).forEach((b) => b.addEventListener('click', () => { const k = Number(b.dataset.pick); if (k !== i) go(k - i) }))
   // swipe on the garment for touch screens
   const stage = $('[data-stage]')
   let x0 = null

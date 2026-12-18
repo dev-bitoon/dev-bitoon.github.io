@@ -33,7 +33,7 @@ These principles come from studying the [reference gallery](https://portfolio.br
 - Fill the first screen with one large headline, one or two lines of text and the main button. Prefer a strong full-screen photograph when one suits the business. Keep the text over it easy to read.
 - Give each section one idea and about one desktop screen of space. Do not use the same layout for two sections in a row.
 - Create rhythm with section backgrounds. Mix light and dark sections, with one bold band in the accent color.
-- Choose fonts, button shape and colors to suit the trade. Use mostly neutral colors with one accent, and one button shape across the site. Keep the palette muted, including the accent. Avoid bright or vivid colors.
+- Choose fonts, button shape and colors to suit the trade, with one button shape across the site. Build every palette with Color Intelligence (`color-intelligence`): start from an anchor colour in the brand, product or main photograph, choose a harmony, give each colour a role and placement, and check every pair with calculated contrast. Palettes do not have to be neutral or muted; let the skill and the trade decide how much colour the site carries.
 - Set main headlines at roughly 54 to 148px on desktop and body text at 16 to 19px. Scale headlines down on phones so words never break and header buttons are never cut off.
 - Highlight at most one word or phrase in the main headline, using color, italics or an outline.
 - Write headings that make a point, such as “Pay nothing until day eight”, instead of labels such as “Our services”. Support them with specific prices, times and steps that are true or clearly presented as part of a fictional concept.
@@ -49,7 +49,7 @@ These principles come from studying the [reference gallery](https://portfolio.br
 ## Building from a reference
 
 - Study the reference's palette, type, shapes, imagery and section layouts before designing. Build original work in that style.
-- Use a muted version of the reference palette unless the user asks for its original colours.
+- Build the palette from the reference's colours with Color Intelligence. Use its exact original colours only when the user asks.
 - When the reference relies on characters or illustrations, draw original ones in the same style. Never copy them.
 - Check headline text against hero art at wide and short screens as well, such as 1920×1080, 1800×850 and 2560×1440, not only 1440 and 390. Cap headline sizes by the container width so they never wrap onto an extra line and run into the art.
 - Keep the header logo, main button and menu on one row at 390px wide.
